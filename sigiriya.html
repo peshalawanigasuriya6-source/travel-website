@@ -22,11 +22,17 @@ body {
 header {
     background: #123b32;
     color: white;
-    padding: 20px 8%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
-header h2 {
+.logo {
     color: #e9bd68;
+    font-size: 25px;
+    font-weight: bold;
 }
 
 header a {
@@ -36,8 +42,9 @@ header a {
 
 .hero {
     min-height: 480px;
-    background: linear-gradient(#0006,#0006),
-    url('https://images.unsplash.com/photo-1588598198321-9735fd5f3c2a');
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('https://commons.wikimedia.org/wiki/Special:FilePath/The_Sigiriya_Rock_Fortress.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -49,91 +56,98 @@ header a {
 }
 
 .hero h1 {
-    font-size: 52px;
+    font-size: 50px;
+    margin-bottom: 15px;
 }
 
 .hero p {
     font-size: 19px;
-    margin-top: 15px;
 }
 
 section {
-    padding: 55px 9%;
+    padding: 65px 8%;
 }
 
-h2 {
+.section-title {
     color: #123b32;
-    margin-bottom: 18px;
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
 .intro {
     text-align: center;
+    max-width: 900px;
+    margin: auto;
 }
 
-.details {
-    background: #f3f5ef;
-}
-
-.grid {
-    display: flex;
-    flex-wrap: wrap;
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 25px;
-    justify-content: center;
+    margin-top: 35px;
 }
 
-.box {
-    background: white;
-    padding: 25px;
-    border-radius: 10px;
-    flex: 1 1 230px;
-    box-shadow: 0 3px 12px #0001;
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
-.box h3 {
-    color: #b58a3b;
-    margin-bottom: 10px;
-}
-
-.tips li {
+.gallery h3 {
+    color: #123b32;
     margin: 12px 0;
 }
 
-.contact {
-    text-align: center;
-    background: #123b32;
-    color: white;
+.gallery p {
+    color: #666;
 }
 
-.contact h2 {
-    color: #e9bd68;
+.history {
+    background: #f3f5ef;
 }
 
-.button {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 25px;
-    background: #e9bd68;
-    color: #123b32;
-    text-decoration: none;
-    border-radius: 25px;
-    font-weight: bold;
+.history-content {
+    max-width: 950px;
+    margin: auto;
+}
+
+.tips {
+    background: #f3f5ef;
+}
+
+.tips ul {
+    max-width: 750px;
+    margin: auto;
+    padding-left: 25px;
 }
 
 footer {
     background: #09251f;
     color: white;
     text-align: center;
-    padding: 22px;
+    padding: 25px;
 }
 
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #e9bd68;
+    color: #123b32;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
 </style>
 </head>
 
 <body>
 
 <header>
-    <h2>Explore Sri Lanka</h2>
-    <p><a href="index.html">← Back to Home</a></p>
+    <div class="logo">Explore Sri Lanka</div>
+    <a href="index.html">← Back to Home</a>
 </header>
 
 <div class="hero">
@@ -143,76 +157,116 @@ footer {
     </div>
 </div>
 
-<section class="intro">
+<section>
+    <div class="intro">
+        <h2 class="section-title">The Magnificent Sigiriya</h2>
 
-    <h2>The Magnificent Sigiriya Rock Fortress</h2>
+        <p>
+        Sigiriya, also known as Lion Rock, is one of Sri Lanka's
+        most remarkable historical attractions. Rising approximately
+        180 metres above the surrounding landscape, this ancient
+        fortress is famous for its royal palace ruins, beautiful
+        gardens, ancient paintings and incredible views.
+        </p>
 
-    <p>
-    Sigiriya is one of Sri Lanka's most remarkable historical
-    and cultural attractions. Known as Lion Rock, this ancient
-    rock fortress rises dramatically above the surrounding
-    landscape. It is famous for its history, beautiful gardens,
-    ancient frescoes and breathtaking views.
-    </p>
-
+        <p>
+        Sigiriya was declared a UNESCO World Heritage Site in 1982.
+        It is an outstanding example of ancient Sri Lankan
+        architecture, engineering and artistic achievement.
+        </p>
+    </div>
 </section>
 
-<section class="details">
+<section class="history">
+    <div class="history-content">
+        <h2 class="section-title">History of Sigiriya</h2>
 
-    <h2>Explore Sigiriya</h2>
+        <p>
+        Sigiriya became the royal capital during the reign of
+        King Kashyapa I in the fifth century AD.
+        The king developed an extraordinary palace complex
+        on top of the massive rock.
+        </p>
 
-    <div class="grid">
+        <p>
+        The surrounding area included defensive walls, moats,
+        water gardens and carefully planned landscapes.
+        Today, these remains provide a fascinating glimpse
+        into the achievements of ancient Sri Lankan civilization.
+        </p>
+    </div>
+</section>
 
-        <div class="box">
-            <h3>History & Heritage</h3>
+<section>
+    <h2 class="section-title">Explore the Highlights</h2>
+
+    <div class="gallery">
+
+        <div>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/LK-sigiriya-anlagen-01.jpg"
+            alt="Sigiriya Gardens">
+            <h3>Water Gardens</h3>
             <p>
-            Discover the fascinating history of the ancient
-            fortress and its remarkable architecture.
+            Discover the ancient gardens, pools, fountains
+            and impressive water engineering systems.
             </p>
         </div>
 
-        <div class="box">
-            <h3>Things to Do</h3>
+        <div>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apsara_paintings,_Sigiriya_(7567488538).jpg"
+            alt="Sigiriya Frescoes">
+            <h3>Ancient Frescoes</h3>
             <p>
-            Explore the gardens, admire ancient artwork
-            and enjoy the surrounding natural beauty.
+            Admire the famous paintings that demonstrate
+            the artistic talent of ancient Sri Lanka.
             </p>
         </div>
 
-        <div class="box">
-            <h3>Nature & Views</h3>
+        <div>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya_rock_fortress.jpg"
+            alt="Lion Paws">
+            <h3>Lion's Paw Terrace</h3>
             <p>
-            Experience beautiful landscapes and impressive
-            views of Sri Lanka's central region.
+            See the impressive stone lion paws at the
+            entrance to the upper fortress.
+            </p>
+        </div>
+
+        <div>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sigiriya_Rock_Fortress.jpg"
+            alt="Sigiriya Rock">
+            <h3>The Summit</h3>
+            <p>
+            Explore the remains of the ancient royal palace
+            and enjoy spectacular views.
             </p>
         </div>
 
     </div>
-
 </section>
 
 <section class="tips">
-
-    <h2>Travel Tips</h2>
+    <h2 class="section-title">Travel Tips</h2>
 
     <ul>
         <li>Start your visit early in the morning.</li>
         <li>Wear comfortable walking shoes.</li>
-        <li>Carry drinking water.</li>
-        <li>Follow visitor safety instructions.</li>
+        <li>Carry sufficient drinking water.</li>
+        <li>Wear suitable sun protection.</li>
+        <li>Follow official visitor safety instructions.</li>
         <li>Respect the historical site and its environment.</li>
     </ul>
-
 </section>
 
-<section class="contact">
+<section style="text-align:center;">
+    <h2 class="section-title">Discover More of Sri Lanka</h2>
 
-    <h2>Discover More of Sri Lanka</h2>
-
-    <p>Continue exploring the beautiful island with us.</p>
+    <p>
+    Continue exploring the beautiful island
+    with Explore Sri Lanka.
+    </p>
 
     <a href="index.html" class="button">Back to Home</a>
-
 </section>
 
 <footer>
@@ -221,3 +275,4 @@ footer {
 
 </body>
 </html>
+  
