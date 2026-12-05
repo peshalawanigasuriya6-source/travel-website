@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Explore Sri Lanka | Travel With Us</title>
+
+<title>Explore Sri Lanka | Discover Paradise</title>
 
 <style>
 * {
@@ -14,7 +16,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    color: #333;
+    color: #26352f;
 }
 
 header {
@@ -24,21 +26,30 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
 }
 
-header h2 {
-    color: #f4c66a;
+.logo {
+    color: #e9bd68;
+    font-size: 25px;
+    font-weight: bold;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
+    margin-left: 22px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e9bd68;
 }
 
 .hero {
-    min-height: 500px;
-    background: linear-gradient(#0005,#0005),
+    min-height: 580px;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
     url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
     background-size: cover;
     background-position: center;
@@ -51,27 +62,44 @@ nav a {
 }
 
 .hero h1 {
-    font-size: 48px;
+    font-size: 52px;
     margin-bottom: 20px;
 }
 
 .hero p {
     font-size: 19px;
+    line-height: 1.7;
 }
 
 .button {
     display: inline-block;
-    margin-top: 25px;
-    padding: 13px 28px;
-    background: #e6b85c;
+    margin-top: 28px;
+    padding: 15px 32px;
+    background: #e9bd68;
     color: #123b32;
     text-decoration: none;
-    border-radius: 5px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: white;
 }
 
 section {
-    padding: 60px 8%;
+    padding: 75px 8%;
     text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #123b32;
+    margin-bottom: 15px;
+}
+
+.section-text {
+    color: #777;
+    line-height: 1.7;
 }
 
 .places {
@@ -79,32 +107,102 @@ section {
     flex-wrap: wrap;
     justify-content: center;
     gap: 25px;
-    margin-top: 35px;
+    margin-top: 40px;
 }
 
 .card {
-    width: 280px;
-    background: #f7f7f2;
-    border-radius: 10px;
+    width: 260px;
+    background: white;
+    border-radius: 12px;
     overflow: hidden;
-    padding-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.12);
+    transition: transform .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
 }
 
 .card img {
     width: 100%;
-    height: 190px;
+    height: 200px;
     object-fit: cover;
 }
 
 .card h3 {
-    margin: 18px;
+    padding: 20px 10px;
+    color: #123b32;
+}
+
+.why {
+    background: #f3f5ef;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.feature {
+    max-width: 250px;
+    padding: 20px;
+}
+
+.feature h3 {
+    color: #123b32;
+    margin-bottom: 12px;
+}
+
+.contact {
+    background: #123b32;
+    color: white;
+}
+
+.contact h2 {
+    color: #e9bd68;
+    margin-bottom: 20px;
 }
 
 footer {
-    background: #123b32;
+    background: #09251f;
     color: white;
     text-align: center;
     padding: 25px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 3px 10px #777;
+}
+
+@media(max-width:700px) {
+    header {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
 }
 </style>
 </head>
@@ -112,52 +210,106 @@ footer {
 <body>
 
 <header>
-    <h2>Explore Sri Lanka</h2>
+    <div class="logo">Explore Sri Lanka</div>
+
     <nav>
         <a href="#">Home</a>
         <a href="#places">Destinations</a>
         <a href="#about">About</a>
+        <a href="#contact">Contact</a>
     </nav>
 </header>
 
 <div class="hero">
     <div>
-        <h1>Discover The Beauty of Sri Lanka</h1>
-        <p>Explore beautiful destinations and unforgettable adventures.</p>
-        <a href="#places" class="button">Explore Now</a>
+        <h1>Discover The Beauty<br>Of Sri Lanka</h1>
+        <p>Explore tropical beaches, ancient wonders and breathtaking landscapes.</p>
+        <a href="#places" class="button">Explore Destinations</a>
     </div>
 </div>
 
 <section id="places">
-    <h2>Popular Destinations</h2>
+
+    <h2 class="section-title">Popular Destinations</h2>
+
+    <p class="section-text">
+        Discover the most beautiful places in Sri Lanka.
+    </p>
 
     <div class="places">
+
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1588598198321-9735fd5f3c2a">
+            <img src="https://images.unsplash.com/photo-1588598198321-9735fd5f3c2a" alt="Sigiriya">
             <h3>Sigiriya</h3>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Ella">
             <h3>Ella</h3>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206" alt="Beach">
             <h3>Beautiful Beaches</h3>
         </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada" alt="Temple">
+            <h3>Kandy</h3>
+        </div>
+
     </div>
+
 </section>
 
-<section id="about">
-    <h2>About Us</h2>
-    <p>Discover beautiful destinations, unforgettable adventures,
-    and unique travel experiences. Explore the world with us!</p>
+<section class="why" id="about">
+
+    <h2 class="section-title">Why Choose Us?</h2>
+
+    <p class="section-text">
+        We help you discover unforgettable travel experiences.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>Beautiful Places</h3>
+            <p>Explore the amazing natural beauty of Sri Lanka.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Memorable Adventures</h3>
+            <p>Enjoy exciting journeys and wonderful experiences.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Friendly Service</h3>
+            <p>We make your travel experience special and memorable.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Ready For Your Next Adventure?</h2>
+
+    <p>Discover Sri Lanka with us and create unforgettable memories.</p>
+
+    <a href="mailto:hello@example.com" class="button">
+        Contact Us
+    </a>
+
 </section>
 
 <footer>
     <p>© 2026 Explore Sri Lanka | All Rights Reserved</p>
 </footer>
+
+<a href="https://wa.me/" class="whatsapp" target="_blank">
+    WhatsApp
+</a>
 
 </body>
 </html>
