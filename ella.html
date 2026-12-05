@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Ella | Explore Sri Lanka</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7f2;
+    color: #333;
+}
+
+header {
+    background: #173f35;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+nav {
+    background: #245849;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.hero {
+    height: 420px;
+    background:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.4)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.section-title {
+    color: #205544;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,.12);
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h3,
+.card p {
+    padding: 0 15px;
+}
+
+.info {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+footer {
+    background: #173f35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #c69b45;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+@media(max-width:600px) {
+    .hero {
+        height: 300px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Explore Sri Lanka</h2>
+    <p>Discover the Beauty of the Island</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#places">Destinations</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1>Discover Ella</h1>
+        <p>Experience the Beauty of Sri Lanka's Hill Country</p>
+    </div>
+</section>
+
+<div class="container">
+
+<section class="info">
+    <h2 class="section-title">Welcome to Ella</h2>
+    <p>
+    Ella is one of the most beautiful mountain destinations
+    in Sri Lanka. Surrounded by green hills, tea plantations,
+    waterfalls and scenic landscapes, Ella offers an
+    unforgettable travel experience.
+    </p>
+</section>
+
+<h2 class="section-title">Famous Attractions in Ella</h2>
+
+<div class="gallery">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Nine Arch Bridge landscape">
+        <h3>Nine Arch Bridge</h3>
+        <p>A famous railway bridge surrounded by beautiful green scenery.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Ella Rock landscape">
+        <h3>Ella Rock</h3>
+        <p>Enjoy spectacular mountain views and natural beauty.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b" alt="Little Adam's Peak landscape">
+        <h3>Little Adam's Peak</h3>
+        <p>A popular hilltop destination with wonderful panoramic views.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9" alt="Ravana Falls">
+        <h3>Ravana Falls</h3>
+        <p>A beautiful waterfall surrounded by lush natural scenery.</p>
+    </div>
+
+</div>
+
+<section class="info">
+    <h2 class="section-title">Things to Do in Ella</h2>
+    <ul>
+        <li>Explore scenic mountain viewpoints.</li>
+        <li>Visit beautiful tea plantations.</li>
+        <li>Enjoy nature photography.</li>
+        <li>Experience the famous train journey.</li>
+        <li>Discover local food and culture.</li>
+    </ul>
+</section>
+
+<section class="info">
+    <h2 class="section-title">How to Reach Ella</h2>
+
+    <h3>From Colombo</h3>
+    <p>Travel to Ella by train or road through Sri Lanka's beautiful hill country.</p>
+
+    <h3>From Kandy</h3>
+    <p>The train journey from Kandy to Ella is famous for its scenic mountain views.</p>
+
+    <h3>By Public Transport</h3>
+    <p>Regular transport connections are available through major towns. Check current schedules before travelling.</p>
+</section>
+
+<section class="info">
+    <h2 class="section-title">Travel Tips</h2>
+    <ul>
+        <li>Carry comfortable walking shoes.</li>
+        <li>Check the weather before travelling.</li>
+        <li>Carry drinking water.</li>
+        <li>Respect nature and keep the environment clean.</li>
+        <li>Plan your visits in advance.</li>
+    </ul>
+</section>
+
+<section class="info">
+    <h2 class="section-title">Discover More of Sri Lanka</h2>
+    <p>
+    Continue exploring the beautiful island with
+    Explore Sri Lanka.
+    </p>
+    <center>
+        <a href="index.html" class="button">Back to Home</a>
+    </center>
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Explore Sri Lanka | Discover. Explore. Experience.</p>
+</footer>
+
+</body>
+</html>
