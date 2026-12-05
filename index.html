@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Sri Lanka | Travel With Us</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+header {
+    background: #123b32;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #f4c66a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(#0005,#0005),
+    url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: #e6b85c;
+    color: #123b32;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.places {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    width: 280px;
+    background: #f7f7f2;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 18px;
+}
+
+footer {
+    background: #123b32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Explore Sri Lanka</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#places">Destinations</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div>
+        <h1>Discover The Beauty of Sri Lanka</h1>
+        <p>Explore beautiful destinations and unforgettable adventures.</p>
+        <a href="#places" class="button">Explore Now</a>
+    </div>
+</div>
+
+<section id="places">
+    <h2>Popular Destinations</h2>
+
+    <div class="places">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588598198321-9735fd5f3c2a">
+            <h3>Sigiriya</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e">
+            <h3>Ella</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206">
+            <h3>Beautiful Beaches</h3>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Discover beautiful destinations, unforgettable adventures,
+    and unique travel experiences. Explore the world with us!</p>
+</section>
+
+<footer>
+    <p>© 2026 Explore Sri Lanka | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
