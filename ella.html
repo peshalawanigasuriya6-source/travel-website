@@ -1,58 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Ella | Explore Sri Lanka</title>
 
-
-.info {
-    background: #ffffff;
-    margin: 25px auto;
-    border-radius: 16px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
-    max-width: 1200px;
-}
-
-.info h3 {
-    color: #27734e;
-    margin-top: 25px;
-}
-
-.info p,
-.info li {
-    font-size: 16px;
-    color: #555;
-}
-
-.card {
-    background: #ffffff;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.10);
-    transition: transform 0.3s ease;
-}
-
-.card:hover {
-    transform: translateY(-6px);
-}
-
-.card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
-
-@media (max-width: 768px) {
-    .section-title {
-        font-size: 24px;
-    }
-
-    section {
-        padding: 30px 5%;
-    }
-}* {
+<style>
+* {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f5f7f2;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.8;
+    background: #f1f6f0;
     color: #333;
 }
 
@@ -76,10 +38,14 @@ nav a {
     font-weight: bold;
 }
 
+nav a:hover {
+    color: #e4c47c;
+}
+
 .hero {
-    height: 420px;
+    min-height: 420px;
     background:
-    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.4)),
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)),
     url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e");
     background-size: cover;
     background-position: center;
@@ -88,22 +54,46 @@ nav a {
     justify-content: center;
     text-align: center;
     color: white;
+    padding: 30px;
 }
 
 .hero h1 {
     font-size: 48px;
+    margin-bottom: 10px;
 }
 
 .container {
-    max-width: 1100px;
+    max-width: 1200px;
     margin: auto;
-    padding: 30px 20px;
+    padding: 25px 20px;
 }
 
 .section-title {
-    color: #205544;
+    color: #174d36;
+    font-size: 30px;
     text-align: center;
     margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #c5a66a;
+}
+
+.info {
+    background: white;
+    padding: 35px;
+    margin: 30px 0;
+    border-radius: 18px;
+    box-shadow: 0 6px 22px rgba(0,0,0,.07);
+}
+
+.info h3 {
+    color: #27734e;
+    margin-top: 25px;
+}
+
+.info p,
+.info li {
+    font-size: 16px;
+    color: #555;
 }
 
 .gallery {
@@ -114,36 +104,27 @@ nav a {
 
 .card {
     background: white;
-    border-radius: 12px;
+    border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 3px 12px rgba(0,0,0,.12);
+    box-shadow: 0 5px 18px rgba(0,0,0,.10);
+    transition: transform .3s ease;
     padding-bottom: 15px;
+}
+
+.card:hover {
+    transform: translateY(-6px);
 }
 
 .card img {
     width: 100%;
-    height: 210px;
+    height: 220px;
     object-fit: cover;
+    display: block;
 }
 
 .card h3,
 .card p {
-    padding: 0 15px;
-}
-
-.info {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    margin-bottom: 25px;
-    line-height: 1.8;
-}
-
-footer {
-    background: #173f35;
-    color: white;
-    text-align: center;
-    padding: 25px;
+    padding: 0 16px;
 }
 
 .button {
@@ -155,9 +136,21 @@ footer {
     text-decoration: none;
 }
 
-@media(max-width:600px) {
+.button:hover {
+    background: #a77d30;
+}
+
+footer {
+    background: #173f35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+@media(max-width: 768px) {
     .hero {
-        height: 300px;
+        min-height: 300px;
     }
 
     .hero h1 {
@@ -167,6 +160,14 @@ footer {
     nav a {
         display: inline-block;
         margin: 7px;
+    }
+
+    .info {
+        padding: 22px;
+    }
+
+    .section-title {
+        font-size: 24px;
     }
 }
 </style>
@@ -193,7 +194,7 @@ footer {
     </div>
 </section>
 
-<div class="container">
+<main class="container">
 
 <section class="info">
     <h2 class="section-title">Discover Ella, Sri Lanka</h2>
@@ -219,7 +220,6 @@ footer {
         photography or a peaceful holiday, Ella offers
         unforgettable experiences for every traveller.
     </p>
-</section>
 </section>
 
 <section>
@@ -249,7 +249,6 @@ footer {
             viewing location.</p>
         </div>
 
-
         <div class="card">
             <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
                  alt="Ella Rock">
@@ -272,7 +271,6 @@ footer {
             you are unfamiliar with the trail.</p>
         </div>
 
-
         <div class="card">
             <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
                  alt="Little Adam's Peak">
@@ -293,7 +291,6 @@ footer {
             the morning for cooler weather and beautiful
             views.</p>
         </div>
-
 
         <div class="card">
             <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9"
@@ -320,10 +317,7 @@ footer {
     </div>
 </section>
 
-</div>
-
 <section class="info">
-    <section class="info">
     <h2 class="section-title">Hidden Gems Around Ella</h2>
 
     <div class="gallery">
@@ -331,7 +325,9 @@ footer {
         <div class="card">
             <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba"
                  alt="Dhowa Rock Temple surroundings">
+
             <h3>Dhowa Rock Temple</h3>
+
             <p>
                 Dhowa Rock Temple is a historic Buddhist
                 temple known for its ancient rock carvings
@@ -342,7 +338,9 @@ footer {
         <div class="card">
             <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
                  alt="Demodara railway landscape">
+
             <h3>Demodara Railway Loop</h3>
+
             <p>
                 Discover a remarkable railway engineering
                 feature where the railway line passes
@@ -353,7 +351,9 @@ footer {
         <div class="card">
             <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9"
                  alt="Kithal Ella waterfall">
+
             <h3>Kithal Ella</h3>
+
             <p>
                 Explore the natural beauty of the Kithal
                 Ella area and enjoy the peaceful
@@ -364,7 +364,9 @@ footer {
         <div class="card">
             <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7"
                  alt="Lipton's Seat tea plantation">
+
             <h3>Lipton's Seat</h3>
+
             <p>
                 Enjoy spectacular views of tea plantations
                 and surrounding mountain landscapes from
@@ -373,7 +375,11 @@ footer {
         </div>
 
     </div>
-</section><h2 class="section-title">Things to Do in Ella</h2>
+</section>
+
+<section class="info">
+    <h2 class="section-title">Things to Do in Ella</h2>
+
     <ul>
         <li>Explore scenic mountain viewpoints.</li>
         <li>Visit beautiful tea plantations.</li>
@@ -387,17 +393,25 @@ footer {
     <h2 class="section-title">How to Reach Ella</h2>
 
     <h3>From Colombo</h3>
-    <p>Travel to Ella by train or road through Sri Lanka's beautiful hill country.</p>
+    <p>
+        Travel to Ella by train or road through Sri Lanka's
+        beautiful hill country.
+    </p>
 
     <h3>From Kandy</h3>
-    <p>The train journey from Kandy to Ella is famous for its scenic mountain views.</p>
+    <p>
+        The train journey from Kandy to Ella is famous
+        for its scenic mountain views.
+    </p>
 
     <h3>By Public Transport</h3>
-    <p>Regular transport connections are available through major towns. Check current schedules before travelling.</p>
+    <p>
+        Regular transport connections are available through
+        major towns. Check current schedules before travelling.
+    </p>
 </section>
 
 <section class="info">
-   <section class="info">
     <h2 class="section-title">Best Time to Visit Ella</h2>
 
     <p>
@@ -438,6 +452,8 @@ footer {
         can change quickly. Carry a light rain jacket and check
         the forecast before travelling.
     </p>
+</section>
+
 <section class="info">
     <h2 class="section-title">Suggested Itineraries in Ella</h2>
 
@@ -479,6 +495,8 @@ footer {
         early in the morning. Allow extra time for travel,
         changing weather and rest.
     </p>
+</section>
+
 <section class="info">
     <h2 class="section-title">Food & Restaurants in Ella</h2>
 
@@ -521,6 +539,8 @@ footer {
         and prices before ordering. Choose clean and
         well-maintained dining places.
     </p>
+</section>
+
 <section class="info">
     <h2 class="section-title">Travel Costs in Ella</h2>
 
@@ -557,7 +577,23 @@ footer {
         personal expenses and unexpected travel needs.
     </p>
 
-    <section class="info">
+    <h3>Budget Travel Tips</h3>
+    <ul>
+        <li>Compare transportation options before travelling.</li>
+        <li>Choose local restaurants for affordable meals.</li>
+        <li>Check entrance fees before visiting attractions.</li>
+        <li>Keep some extra money for unexpected expenses.</li>
+        <li>Plan your daily activities in advance.</li>
+    </ul>
+
+    <p>
+        <strong>Important:</strong> Travel costs may change
+        depending on the season, service provider and visitor
+        preferences. Confirm current prices before travelling.
+    </p>
+</section>
+
+<section class="info">
     <h2 class="section-title">Safety & Responsible Travel in Ella</h2>
 
     <p>
@@ -603,21 +639,11 @@ footer {
         <strong>Travel Responsibly:</strong>
         Help preserve Ella's natural beauty for future generations.
     </p>
-</section><h3>Budget Travel Tips</h3>
-    <ul>
-        <li>Compare transportation options before travelling.</li>
-        <li>Choose local restaurants for affordable meals.</li>
-        <li>Check entrance fees before visiting attractions.</li>
-        <li>Keep some extra money for unexpected expenses.</li>
-        <li>Plan your daily activities in advance.</li>
-    </ul>
+</section>
 
-    <p>
-        <strong>Important:</strong> Travel costs may change
-        depending on the season, service provider and visitor
-        preferences. Confirm current prices before travelling.
-    </p>
-</section></section></section></section> <h2 class="section-title">Travel Tips</h2>
+<section class="info">
+    <h2 class="section-title">Travel Tips</h2>
+
     <ul>
         <li>Carry comfortable walking shoes.</li>
         <li>Check the weather before travelling.</li>
@@ -629,16 +655,18 @@ footer {
 
 <section class="info">
     <h2 class="section-title">Discover More of Sri Lanka</h2>
+
     <p>
-    Continue exploring the beautiful island with
-    Explore Sri Lanka.
+        Continue exploring the beautiful island with
+        Explore Sri Lanka.
     </p>
+
     <center>
         <a href="index.html" class="button">Back to Home</a>
     </center>
 </section>
 
-</div>
+</main>
 
 <footer>
     <p>© 2026 Explore Sri Lanka | Discover. Explore. Experience.</p>
