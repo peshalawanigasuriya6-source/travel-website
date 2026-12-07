@@ -88,6 +88,19 @@ section {
     margin-top: 35px;
 }
 
+.gallery > div {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
 .gallery img {
     width: 100%;
     height: 230px;
@@ -98,12 +111,14 @@ section {
 .gallery h3 {
     color: #123b32;
     margin: 12px 0;
+    font-size: 19px;
 }
 
 .gallery p {
     color: #666;
+    line-height: 1.7;
+    font-size: 15px;
 }
-
 .history {
     background: #f3f5ef;
 }
