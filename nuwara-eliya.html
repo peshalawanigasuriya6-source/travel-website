@@ -151,7 +151,34 @@ footer {
     nav a {
         display: inline-block;
         margin: 6px;
-    }
+    } section {
+    padding: 65px 8%;
+    background: #ffffff;
+}
+
+section:nth-of-type(even) {
+    background: #f3f5ef;
+}
+
+.section-title {
+    color: #123b32;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    background: #e9bd68;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
 }
 <style>
 * {
