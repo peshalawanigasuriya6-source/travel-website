@@ -1,19 +1,27 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Nuwara Eliya | Explore Sri Lanka</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Discover Nuwara Eliya, Sri Lanka's Little England. Explore Gregory Lake, Hakgala Gardens, Horton Plains, tea estates and beautiful hill-country attractions.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -23,10 +31,12 @@ body {
     line-height: 1.7;
 }
 
+/* HEADER */
+
 header {
     background: #123b32;
     color: white;
-    padding: 22px 8%;
+    padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -36,54 +46,29 @@ header {
 .logo {
     color: #e9bd68;
     font-family: 'Playfair Display', serif;
-    font-size: 25px;
+    font-size: 26px;
     font-weight: bold;
-}
-
-header a {
-    color: white;
-    text-decoration: none;
-}
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #f5f8f4;
-    color: #333;
-}
-
-header {
-    background: #123b32;
-    padding: 20px;
-    text-align: center;
-}
-
-header h2 {
-    color: #e9bd68;
-    font-family: 'Playfair Display', serif;
-    font-size: 28px;
-}
-
-nav {
-    margin-top: 12px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 12px;
+    margin-left: 20px;
     font-size: 14px;
 }
 
+nav a:hover {
+    color: #e9bd68;
+}
+
+/* HERO */
+
 .hero {
-    min-height: 480px;
+    min-height: 520px;
     background:
-    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)),
-    url("https://images.unsplash.com/photo-1585171353887-4a6caf1e852e?auto=format&fit=crop&fm=jpg&q=85&w=1800");
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1585171353887-4a6caf1e852e?auto=format&fit=crop&w=1800&q=85");
+
     background-size: cover;
     background-position: center;
     display: flex;
@@ -93,81 +78,30 @@ nav a {
     color: white;
     padding: 30px;
 }
+
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: 52px;
+    font-size: 58px;
+    color: #e9bd68;
     margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 19px;
-}
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 55px;
-    color: #e9bd68;
+    font-size: 20px;
 }
 
-.hero p {
-    font-size: 18px;
-    margin-top: 15px;
-}
+/* COMMON SECTIONS */
 
-.info {
-    background: white;
-    max-width: 1200px;
-    margin: 30px auto;
-    padding: 35px;
-    border-radius: 16px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
-    line-height: 1.8;
-}
-
-.section-title {
-    font-family: 'Playfair Display', serif;
-    color: #123b32;
-    font-size: 30px;
-    margin-bottom: 20px;
-}
-
-footer {
-    background: #123b32;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    margin-top: 40px;
-}
-
-@media(max-width:768px) {
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    .info {
-        margin: 20px 12px;
-        padding: 22px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 6px;
-    } section {
+section {
     padding: 65px 8%;
-    background: #ffffff;
-}
-
-section:nth-of-type(even) {
-    background: #f3f5ef;
 }
 
 .section-title {
-    color: #123b32;
     font-family: 'Playfair Display', serif;
+    color: #123b32;
     font-size: 34px;
     text-align: center;
     margin-bottom: 25px;
-    padding-bottom: 15px;
-    position: relative;
 }
 
 .section-title::after {
@@ -179,44 +113,225 @@ section:nth-of-type(even) {
     margin: 12px auto 0;
     border-radius: 5px;
 }
-}
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+/* INTRO */
+
+.info {
+    background: white;
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 45px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
 }
 
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #f5f8f4;
-    color: #333;
-    line-height: 1.7;
+.info p {
+    margin-bottom: 15px;
+    text-align: center;
 }
+
+/* ATTRACTIONS */
+
+.attractions {
+    background: #f3f5ef;
+}
+
+.section-intro {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.attraction-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.attraction-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,.08);
+    transition: transform .3s;
+}
+
+.attraction-card:hover {
+    transform: translateY(-6px);
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    color: #123b32;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+/* OTHER CONTENT */
+
+.content-box {
+    background: white;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.05);
+}
+
+.content-box p {
+    margin-bottom: 12px;
+}
+
+.content-box ul {
+    padding-left: 25px;
+}
+
+.content-box li {
+    margin-bottom: 10px;
+}
+
+/* ITINERARY */
+
+.itinerary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.day-box {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.05);
+}
+
+.day-box h3 {
+    color: #123b32;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #123b32;
+    color: white;
+    text-align: center;
+    padding: 28px;
+    margin-top: 40px;
+}
+
+footer span {
+    color: #e9bd68;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px) {
+
+    .attraction-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .info {
+        margin: 20px 12px;
+        padding: 25px;
+    }
+
+    .attraction-grid,
+    .itinerary {
+        grid-template-columns: 1fr;
+    }
+
+}
+
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <h2>Explore Sri Lanka</h2>
+
+    <div class="logo">Explore Sri Lanka</div>
 
     <nav>
         <a href="index.html">Home</a>
         <a href="sigiriya.html">Sigiriya</a>
         <a href="ella.html">Ella</a>
+        <a href="#attractions">Attractions</a>
     </nav>
+
 </header>
 
+
+<!-- HERO -->
+
 <section class="hero">
+
     <div>
         <h1>Nuwara Eliya</h1>
         <p>Discover the Little England of Sri Lanka</p>
     </div>
+
 </section>
 
+
+<!-- INTRODUCTION -->
+
 <section class="info">
-<section class="info">
+
     <h2 class="section-title">Welcome to Nuwara Eliya</h2>
 
     <p>
@@ -233,33 +348,347 @@ body {
         Nuwara Eliya offers unforgettable experiences for
         every traveller.
     </p>
+
 </section>
 
-<section class="attractions">
+
+<!-- ATTRACTIONS -->
+
+<section class="attractions" id="attractions">
 
     <h2 class="section-title">Top Attractions in Nuwara Eliya</h2>
 
-    <p>
+    <p class="section-intro">
         Discover the beautiful attractions of Nuwara Eliya,
         from peaceful lakes and colourful gardens to misty
         mountain landscapes and historic landmarks.
     </p>
 
-    <div class="attraction-card">
+    <div class="attraction-grid">
 
-        <img src="GREGORY_LAKE_IMAGE_URL" alt="Gregory Lake in Nuwara Eliya">
+        <!-- GREGORY LAKE -->
 
-        <div class="card-content">
-            <h3>Gregory Lake</h3>
+        <div class="attraction-card">
 
-            <p>
-                Gregory Lake is one of the most popular attractions
-                in Nuwara Eliya. Surrounded by beautiful green hills,
-                it is a wonderful place to enjoy peaceful scenery,
-                fresh mountain air and relaxing lakeside views.
-            </p>
+            <img
+            src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Nuwara_Eliya_Gregory_Lake.jpg"
+            alt="Gregory Lake in Nuwara Eliya">
+
+            <div class="card-content">
+
+                <h3>Gregory Lake</h3>
+
+                <p>
+                    Gregory Lake is one of the most popular
+                    attractions in Nuwara Eliya. Surrounded by
+                    beautiful green hills, it is a wonderful
+                    place to enjoy peaceful scenery and relaxing
+                    lakeside views.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- HAKGALA GARDENS -->
+
+        <div class="attraction-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80"
+            alt="Green botanical garden scenery">
+
+            <div class="card-content">
+
+                <h3>Hakgala Botanical Garden</h3>
+
+                <p>
+                    Hakgala Botanical Garden is famous for
+                    its beautiful flowers, roses, orchids
+                    and diverse plant collections. It is
+                    a peaceful place surrounded by nature.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- HORTON PLAINS -->
+
+        <div class="attraction-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
+            alt="Mountain and highland landscape">
+
+            <div class="card-content">
+
+                <h3>Horton Plains National Park</h3>
+
+                <p>
+                    Horton Plains is a beautiful highland
+                    national park known for its cloud forests,
+                    grasslands, World's End viewpoint and
+                    scenic walking trails.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- VICTORIA PARK -->
+
+        <div class="attraction-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=80"
+            alt="Beautiful green nature scenery">
+
+            <div class="card-content">
+
+                <h3>Victoria Park</h3>
+
+                <p>
+                    Victoria Park is a peaceful green space
+                    in the heart of Nuwara Eliya. Visitors
+                    can enjoy colourful flowers, beautiful
+                    gardens and relaxing walks.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PEDRO TEA ESTATE -->
+
+        <div class="attraction-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=80"
+            alt="Tea plantation scenery">
+
+            <div class="card-content">
+
+                <h3>Pedro Tea Estate</h3>
+
+                <p>
+                    Pedro Tea Estate offers an opportunity
+                    to discover Sri Lanka's famous Ceylon tea.
+                    Visitors can learn about tea production
+                    and enjoy the surrounding estate scenery.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEETHA AMMAN TEMPLE -->
+
+        <div class="attraction-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80"
+            alt="Historic architectural scenery">
+
+            <div class="card-content">
+
+                <h3>Seetha Amman Temple</h3>
+
+                <p>
+                    Seetha Amman Temple is a well-known Hindu
+                    temple located in Seetha Eliya. It is
+                    associated with the Ramayana tradition
+                    and attracts many visitors.
+                </p>
+
+            </div>
+
         </div>
 
     </div>
 
 </section>
+
+
+<!-- THINGS TO DO -->
+
+<section>
+
+    <h2 class="section-title">Things to Do in Nuwara Eliya</h2>
+
+    <div class="content-box">
+
+        <ul>
+            <li>Enjoy a peaceful walk around Gregory Lake.</li>
+            <li>Explore the beautiful gardens at Hakgala.</li>
+            <li>Discover the scenic landscapes of Horton Plains.</li>
+            <li>Visit a tea estate and learn about Ceylon tea.</li>
+            <li>Explore the town's historic buildings.</li>
+            <li>Enjoy the cool climate and beautiful mountain views.</li>
+            <li>Discover local food and fresh highland produce.</li>
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- BEST TIME TO VISIT -->
+
+<section>
+
+    <h2 class="section-title">Best Time to Visit Nuwara Eliya</h2>
+
+    <div class="content-box">
+
+        <p>
+            Nuwara Eliya has a cool highland climate throughout
+            the year. The weather can change quickly, with
+            sunshine, mist and rain occurring at different times.
+        </p>
+
+        <p>
+            April is a popular period because of the seasonal
+            festivities and flower displays. Visitors should
+            check the local weather forecast before travelling
+            and prepare for cool conditions.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- HOW TO REACH -->
+
+<section>
+
+    <h2 class="section-title">How to Reach Nuwara Eliya</h2>
+
+    <div class="content-box">
+
+        <p>
+            Nuwara Eliya can be reached by road from several
+            major cities in Sri Lanka.
+        </p>
+
+        <ul>
+
+            <li>
+                <strong>From Colombo:</strong>
+                Travel through the central highlands by road
+                using the main routes towards Nuwara Eliya.
+            </li>
+
+            <li>
+                <strong>From Kandy:</strong>
+                Enjoy a scenic road journey through the
+                beautiful hill-country landscapes.
+            </li>
+
+            <li>
+                <strong>By Train:</strong>
+                Travel to Nanu Oya Railway Station and continue
+                to Nuwara Eliya by road.
+            </li>
+
+            <li>
+                <strong>From Ella:</strong>
+                Travel through the scenic highland roads
+                towards Nuwara Eliya.
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- ACCOMMODATION -->
+
+<section>
+
+    <h2 class="section-title">Accommodation in Nuwara Eliya</h2>
+
+    <div class="content-box">
+
+        <p>
+            Nuwara Eliya offers a variety of accommodation
+            options for visitors, including hotels, guesthouses,
+            holiday cottages and comfortable stays surrounded
+            by tea plantations and mountain scenery.
+        </p>
+
+        <p>
+            Visitors can choose accommodation according to
+            their budget, travel plans and preferred location.
+            It is advisable to check recent reviews and confirm
+            availability before making a reservation.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ITINERARY -->
+
+<section>
+
+    <h2 class="section-title">Suggested 2-Day Itinerary</h2>
+
+    <div class="itinerary">
+
+        <div class="day-box">
+
+            <h3>Day 01 – Explore the Town</h3>
+
+            <ul>
+                <li>Visit Gregory Lake.</li>
+                <li>Explore Victoria Park.</li>
+                <li>Discover the historic town centre.</li>
+                <li>Visit Pedro Tea Estate.</li>
+                <li>Enjoy the beautiful evening scenery.</li>
+            </ul>
+
+        </div>
+
+
+        <div class="day-box">
+
+            <h3>Day 02 – Nature and Culture</h3>
+
+            <ul>
+                <li>Visit Horton Plains early in the morning.</li>
+                <li>Explore Hakgala Botanical Garden.</li>
+                <li>Visit Seetha Amman Temple.</li>
+                <li>Enjoy the surrounding mountain scenery.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 <span>Explore Sri Lanka</span> |
+        Discover Paradise
+    </p>
+
+</footer>
+
+
+</body>
+</html>
