@@ -1,28 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <url>
-    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url>
+<loc>https://peshalawanigasuriya6-source.github.io/travel-website/</loc>
+</url>
 
-  <url>
-    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/sigiriya.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+<url>
+<loc>https://peshalawanigasuriya6-source.github.io/travel-website/sigiriya.html</loc>
+</url>
 
-  <url>
-    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/ella.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+<url>
+<loc>https://peshalawanigasuriya6-source.github.io/travel-website/ella.html</loc>
+</url>
 
-  <url>
-    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/nuwara-eliya.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+<url>
+<loc>https://peshalawanigasuriya6-source.github.io/travel-website/nuwara-eliya.html</loc>
+</url>
 
 </urlset>
