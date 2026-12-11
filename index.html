@@ -1,288 +1,743 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://googletagmanager.com"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SF26W1XTEQ');</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="qADeXtTiV6gVvhnPAieut39Nn4_fQNFc63veyLcAO08" />
-<title>Explore Sri Lanka | Luxury & Tailor-Made Island Tours</title>
-<link href="https://googleapis.com" rel="stylesheet">
-<style>
-:root{--green:#123b32;--dark:#09251f;--gold:#e9bd68;--gold-d:#d4a03c;--bg:#f6f8f5;--txt:#1f2d27;--muted:#63706a}
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:'Poppins',sans-serif;color:var(--txt);background:#fff;line-height:1.6}
-h1,h2,h3,.logo{font-family:'Playfair Display',serif}
-header{position:sticky;top:0;z-index:1000;background:rgba(18,59,50,.96);color:#fff;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 4px 20px rgba(0,0,0,.15)}
-.logo{color:var(--gold);font-size:26px;font-weight:800;text-decoration:none}
-nav{display:flex;align-items:center;gap:25px}
-nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;transition:.3s}
-nav a:hover{color:var(--gold)}
-.nav-cta{background:var(--gold);color:var(--green)!important;padding:9px 20px;border-radius:25px;font-weight:600!important}
-.nav-cta:hover{background:#fff}
-.hero{position:relative;min-height:88vh;background:linear-gradient(to bottom,rgba(9,37,31,.55),rgba(9,37,31,.7)),url('https://wikimedia.org');background-size:cover;background-position:center;display:flex;justify-content:center;align-items:center;text-align:center;color:#fff;padding:40px 20px}
-.hero-content{max-width:820px}
-.hero-badge{display:inline-block;background:rgba(233,189,104,.2);border:1px solid var(--gold);color:var(--gold);padding:6px 18px;border-radius:30px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px}
-.hero h1{font-size:54px;font-weight:800;line-height:1.15;margin-bottom:20px;text-shadow:0 4px 15px rgba(0,0,0,.5)}
-.hero p{font-size:18px;font-weight:300;color:#f0f4f2;max-width:650px;margin:0 auto}
-.hero-buttons{margin-top:32px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
-.button{display:inline-block;padding:15px 34px;background:linear-gradient(135deg,#f5d58a,#d9a441);color:var(--green);text-decoration:none;border-radius:35px;font-weight:600;font-size:15px;transition:.3s}
-.button:hover{background:#fff;transform:translateY(-3px)}
-.button-outline{display:inline-block;padding:14px 32px;background:transparent;color:#fff;border:2px solid #fff;text-decoration:none;border-radius:35px;font-weight:500;font-size:15px;transition:.3s}
-.button-outline:hover{background:#fff;color:var(--green)}
-.hero-credit{position:absolute;bottom:12px;right:20px;font-size:11px;color:rgba(255,255,255,.75);background:rgba(0,0,0,.4);padding:4px 10px;border-radius:6px}
-.hero-credit a{color:var(--gold);text-decoration:none}
-section{padding:80px 8%;text-align:center}
-.section-subtitle{color:var(--gold-d);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
-.section-title{font-size:38px;color:var(--green);margin-bottom:14px}
-.section-text{color:var(--muted);max-width:650px;margin:0 auto;font-size:15px}
-.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:45px;text-align:left}
-.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08);border:1px solid #eef1ef;transition:.35s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-8px);box-shadow:0 16px 40px rgba(18,59,50,.16)}
-.card-img-wrapper{width:100%;height:210px;overflow:hidden}
-.card img{width:100%;height:100%;object-fit:cover;transition:.5s}
-.card:hover img{transform:scale(1.08)}
-.card-body{padding:22px;flex-grow:1;display:flex;flex-direction:column;justify-content:space-between}
-.card h3{font-size:22px;color:var(--green);margin-bottom:8px}
-.card-desc{font-size:14px;color:var(--muted);margin-bottom:16px}
-.card-link{display:inline-block;color:var(--green);font-weight:600;font-size:14px;text-decoration:none;margin-bottom:12px}
-.card-link:hover{color:var(--gold-d)}
-.photo-credit{font-size:10px;color:#99a39e;border-top:1px solid #f0f2f1;padding-top:8px}
-.photo-credit a{color:#7d8a84;text-decoration:none}
-.packages-section{background:var(--bg)}
-.package-card{background:#fff;border-radius:16px;padding:30px;box-shadow:0 8px 25px rgba(0,0,0,.06);border-top:5px solid var(--gold);text-align:left;display:flex;flex-direction:column;justify-content:space-between}
-.package-tag{display:inline-block;background:#e8f0ed;color:var(--green);font-size:12px;font-weight:600;padding:4px 12px;border-radius:20px;margin-bottom:12px;width:fit-content}
-.package-card h3{font-size:22px;color:var(--green);margin-bottom:12px}
-.package-list{list-style:none;margin:15px 0 25px;font-size:14px;color:var(--muted)}
-.package-list li{margin-bottom:8px;padding-left:20px;position:relative}
-.package-list li::before{content:"✓";position:absolute;left:0;color:var(--gold-d);font-weight:bold}
-.btn-book{display:block;text-align:center;background:var(--green);color:#fff;padding:12px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;transition:.3s}
-.btn-book:hover{background:var(--gold-d);color:var(--dark)}
-.about-text{max-width:800px;margin:20px auto 45px;font-size:16px;line-height:1.8;color:var(--muted)}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px;margin-top:20px}
-.feature{background:var(--bg);padding:30px 22px;border-radius:14px;transition:.3s}
-.feature:hover{transform:translateY(-5px)}
-.feature-icon{font-size:32px;margin-bottom:14px}
-.feature h3{color:var(--green);font-size:20px;margin-bottom:10px}
-.feature p{font-size:14px;color:var(--muted)}
-.contact{background:var(--green);color:#fff}
-.contact .section-title{color:var(--gold)}
-.contact .section-text{color:#d6e0dc}
-.inquiry-form{max-width:600px;margin:35px auto 0;background:rgba(255,255,255,.06);padding:30px;border-radius:16px;border:1px solid rgba(233,189,104,.25);text-align:left}
-.form-group{margin-bottom:16px}
-.form-group label{display:block;font-size:13px;margin-bottom:6px;color:var(--gold)}
-.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 14px;border-radius:8px;border:none;font-family:'Poppins',sans-serif;font-size:14px;outline:none}
-.submit-btn{width:100%;padding:14px;background:linear-gradient(135deg,#f5d58a,#d9a441);color:var(--dark);border:none;border-radius:8px;font-weight:700;font-size:15px;cursor:pointer}
-.submit-btn:hover{background:#fff}
-footer{background:var(--dark);color:#fff;padding:50px 20px 30px;text-align:center}
-footer h3{font-size:26px;color:var(--gold);margin-bottom:8px}
-.footer-links{margin:22px 0}
-.footer-links a{color:#d6e0dc;text-decoration:none;margin:0 14px;font-size:14px}
-.footer-links a:hover{color:var(--gold)}
-.copyright{font-size:12px;margin-top:25px;color:#8a9993}
-.whatsapp{position:fixed;bottom:24px;right:24px;z-index:999;background:#25d366;color:#fff;padding:13px 22px;border-radius:50px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 6px 20px rgba(37,211,102,.4);display:flex;align-items:center;gap:8px}
-@media(max-width:768px){header{flex-direction:column;gap:14px;padding:16px 5%}nav{gap:15px;flex-wrap:wrap;justify-content:center}.hero h1{font-size:36px}.section-title{font-size:30px}}
-</style>
-</head>
-<body>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<header>
-    <a href="#" class="logo">Explore Sri Lanka</a>
-    <nav>
-        <a href="#">Home</a>
-        <a href="#places">Destinations</a>
+  <title>Explore Sri Lanka | Discover Paradise</title>
+
+  <meta name="description" content="Discover Sri Lanka with Explore Sri Lanka. Explore beautiful destinations, cultural attractions, scenic landscapes and unforgettable tour experiences.">
+
+  <meta name="keywords" content="Sri Lanka travel, Sri Lanka tourism, Sigiriya, Ella, Nuwara Eliya, Kandy, Sri Lanka tour packages">
+
+  <meta name="author" content="Explore Sri Lanka">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SF26W1XTEQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SF26W1XTEQ');
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f6f8f5;
+      color: #26352e;
+      line-height: 1.7;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    header {
+      background: #123b32;
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: #e9bd68;
+      font-family: 'Playfair Display', serif;
+      font-size: 25px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: white;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #e9bd68;
+    }
+
+    /* Hero Section */
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.55)),
+        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85')
+        center/cover no-repeat;
+      padding: 100px 20px;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .hero h1 {
+      font-size: 58px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #e9bd68;
+      color: #123b32;
+      padding: 13px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      margin: 6px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: white;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: white;
+      border: 2px solid white;
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: #123b32;
+    }
+
+    /* General Sections */
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+      color: #123b32;
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: #68756e;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Destination Cards */
+
+    .destination-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .destination-card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .destination-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+    }
+
+    .destination-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .destination-info {
+      padding: 22px;
+    }
+
+    .destination-info h3 {
+      color: #123b32;
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .destination-info p {
+      color: #68756e;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .destination-info a {
+      color: #a87926;
+      font-weight: 600;
+    }
+
+    /* Tour Packages */
+
+    .packages {
+      background: #eaf0eb;
+    }
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .package-card {
+      background: white;
+      padding: 30px 25px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    }
+
+    .package-card h3 {
+      color: #123b32;
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .package-card p {
+      color: #68756e;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    /* Why Choose Us */
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 28px 22px;
+      text-align: center;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    }
+
+    .feature-card h3 {
+      color: #123b32;
+      margin-bottom: 10px;
+      font-size: 21px;
+    }
+
+    .feature-card p {
+      color: #68756e;
+      font-size: 14px;
+    }
+
+    /* Contact */
+
+    .contact-section {
+      background: #123b32;
+      color: white;
+    }
+
+    .contact-section .section-title h2 {
+      color: #e9bd68;
+    }
+
+    .contact-section .section-title p {
+      color: #e4ebe5;
+    }
+
+    .contact-form {
+      max-width: 650px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      width: 100%;
+      padding: 13px;
+      margin-bottom: 15px;
+      border: 1px solid #d5ddd7;
+      border-radius: 7px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 14px;
+    }
+
+    .contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #0b2923;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: #d3ddd6;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background: #25D366;
+      color: white;
+      padding: 13px 18px;
+      border-radius: 30px;
+      font-weight: 600;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Mobile Responsive */
+
+    @media (max-width: 768px) {
+      .navbar {
+        justify-content: center;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .hero {
+        min-height: 520px;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .section-title h2 {
+        font-size: 30px;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>   <!-- Navigation -->
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">Explore Sri Lanka</a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
         <a href="#packages">Tour Packages</a>
         <a href="#about">Why Us</a>
-        <a href="#contact" class="nav-cta">Plan Your Trip</a>
-    </nav>
-</header>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<div class="hero">
+  <!-- Hero Section -->
+  <section class="hero" id="home">
     <div class="hero-content">
-        <span class="hero-badge">Authentic Island Experiences</span>
-        <h1>Welcome to Sri Lanka<br>The Pearl of the Indian Ocean</h1>
-        <p>Discover ancient royal cities, misty tea plantations, thrilling wildlife safaris, and golden tropical beaches with personalized local hospitality.</p>
-        <div class="hero-buttons">
-            <a href="#packages" class="button">View Tour Packages</a>
-            <a href="#places" class="button-outline">Explore Destinations</a>
-        </div>
-    </div>
-    <div class="hero-credit">
-        Photo: Wimukthi Bandara | <a href="https://wikimedia.org" target="_blank">Wikimedia Commons</a> | <a href="https://creativecommons.org" target="_blank">CC BY-SA 4.0</a>
-    </div>
-</div>
-<section id="places">
-    <div class="section-subtitle">Iconic Locations</div>
-    <h2 class="section-title">Popular Destinations</h2>
-    <p class="section-text">
-        From UNESCO World Heritage sites to serene coastal escapes,
-        explore the wonders of Sri Lanka.
-    </p>
+      <h1>Welcome to Sri Lanka</h1>
 
-    <div class="places">
+      <h2 style="font-size:28px; margin-bottom:18px; color:#e9bd68;">
+        The Pearl of the Indian Ocean
+      </h2>
+
+      <p>
+        Discover ancient royal cities, misty tea plantations,
+        thrilling wildlife safaris and golden tropical beaches
+        with unforgettable Sri Lankan hospitality.
+      </p>
+
+      <a href="#packages" class="btn">View Tour Packages</a>
+      <a href="#destinations" class="btn btn-outline">Explore Destinations</a>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Explore Sri Lanka</h2>
+        <p>
+          Discover the beauty of Sri Lanka through its historic
+          landmarks, beautiful mountains, cultural attractions
+          and tropical coastlines.
+        </p>
+      </div>
+
+      <div class="destination-grid">
 
         <!-- Sigiriya -->
-        <div class="card">
-            <div class="card-img-wrapper">
-                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
-                     alt="Sri Lankan landscape">
-            </div>
-            <div class="card-body">
-                <div>
-                    <h3>Sigiriya</h3>
-                    <p class="card-desc">
-                        Climb the iconic 5th-century Lion Rock fortress
-                        surrounded by ancient water gardens and jungle views.
-                    </p>
-                    <a href="sigiriya.html" class="card-link">Explore Sigiriya →</a>
-                </div>
-            </div>
+        <div class="destination-card">
+          <img
+            src="https://images.unsplash.com/photo-1588598198321-9735fd5b6b2b?auto=format&fit=crop&w=900&q=80"
+            alt="Sigiriya Rock Fortress"
+            loading="lazy">
+
+          <div class="destination-info">
+            <h3>Sigiriya</h3>
+            <p>
+              Explore the ancient Sigiriya Rock Fortress,
+              remarkable gardens and the fascinating history
+              of Sri Lanka's cultural heritage.
+            </p>
+            <a href="sigiriya.html">Explore Sigiriya →</a>
+          </div>
         </div>
 
         <!-- Ella -->
-        <div class="card">
-            <div class="card-img-wrapper">
-                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
-                     alt="Beautiful mountain scenery">
-            </div>
-            <div class="card-body">
-                <div>
-                    <h3>Ella</h3>
-                    <p class="card-desc">
-                        Experience scenic train rides, the famous Nine Arch
-                        Bridge, Little Adam's Peak and mountain valleys.
-                    </p>
-                    <a href="ella.html" class="card-link">Explore Ella →</a>
-                </div>
-            </div>
+        <div class="destination-card">
+          <img
+            src="https://images.unsplash.com/photo-1586611292717-f828b167408c?auto=format&fit=crop&w=900&q=80"
+            alt="Mountain scenery in Ella"
+            loading="lazy">
+
+          <div class="destination-info">
+            <h3>Ella</h3>
+            <p>
+              Experience scenic train rides, the famous
+              Nine Arch Bridge, Little Adam's Peak and
+              beautiful mountain valleys.
+            </p>
+            <a href="ella.html">Explore Ella →</a>
+          </div>
         </div>
 
         <!-- Nuwara Eliya -->
-        <div class="card">
-            <div class="card-img-wrapper">
-                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80"
-                     alt="Misty lake and mountain scenery">
-            </div>
-            <div class="card-body">
-                <div>
-                    <h3>Nuwara Eliya</h3>
-                    <p class="card-desc">
-                        Explore emerald tea estates, waterfalls and cool
-                        misty highlands in Sri Lanka's hill country.
-                    </p>
-                    <a href="nuwara-eliya.html" class="card-link">
-                        Explore Nuwara Eliya →
-                    </a>
-                </div>
-            </div>
+        <div class="destination-card">
+          <img
+            src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=80"
+            alt="Green mountain landscape"
+            loading="lazy">
+
+          <div class="destination-info">
+            <h3>Nuwara Eliya</h3>
+            <p>
+              Discover emerald tea estates, beautiful
+              waterfalls, cool weather and the charm
+              of Sri Lanka's hill country.
+            </p>
+            <a href="nuwara-eliya.html">Explore Nuwara Eliya →</a>
+          </div>
         </div>
 
         <!-- Mirissa -->
-        <div class="card">
-            <div class="card-img-wrapper">
-                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
-                     alt="Tropical beach">
-            </div>
-            <div class="card-body">
-                <div>
-                    <h3>Mirissa & South Coast</h3>
-                    <p class="card-desc">
-                        Enjoy sunny beaches, whale watching, surfing and
-                        the historic beauty of Galle Fort.
-                    </p>
-                    <a href="#packages" class="card-link">Plan Beach Escape →</a>
-                </div>
-            </div>
+        <div class="destination-card">
+          <img
+            src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80"
+            alt="Tropical beach scenery"
+            loading="lazy">
+
+          <div class="destination-info">
+            <h3>Mirissa & South Coast</h3>
+            <p>
+              Relax on tropical beaches, enjoy coastal
+              scenery and discover the beautiful southern
+              coastline of Sri Lanka.
+            </p>
+            <a href="#contact">Explore South Coast →</a>
+          </div>
         </div>
 
         <!-- Kandy -->
-        <div class="card">
-            <div class="card-img-wrapper">
-                <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80"
-                     alt="Historic architecture">
-            </div>
-            <div class="card-body">
-                <div>
-                    <h3>Kandy</h3>
-                    <p class="card-desc">
-                        Visit the sacred Temple of the Tooth Relic,
-                        beautiful lakeside paths and botanical gardens.
-                    </p>
-                    <a href="#packages" class="card-link">Plan Cultural Tour →</a>
-                </div>
-            </div>
+        <div class="destination-card">
+          <img
+            src="https://images.unsplash.com/photo-1588258524675-c7f3d7d5e4f1?auto=format&fit=crop&w=900&q=80"
+            alt="Sri Lankan cultural scenery"
+            loading="lazy">
+
+          <div class="destination-info">
+            <h3>Kandy</h3>
+            <p>
+              Experience Sri Lankan culture, visit the
+              Temple of the Sacred Tooth Relic and enjoy
+              the peaceful beauty of Kandy.
+            </p>
+            <a href="#contact">Explore Kandy →</a>
+          </div>
         </div>
 
+      </div>
     </div>
-</section>
+  </section>
 
-Ella Experience scenic train rides, the famous Nine Arch Bridge, Little Adam's Peak, and mountain valleys.Explore Ella →
-Photo: Janith Pramuditha / Wikimedia Commons | CC BY-SA 4.0
-Nuwara EliyaStroll through emerald tea estates, waterfalls, and cool misty highlands in Sri Lanka's hill country.Explore Nuwara Eliya →
-Photo: Rowan Heuvel / Unsplash
-Mirissa & South CoastUnwind on sunny beaches, spot blue whales, surf warm waves, and walk along historic Galle Fort.Plan Beach Escape →
-Photo: Tharakaliyanage / Wikimedia Commons | CC BY-SA 4.0
-KandyVisit the sacred Temple of the Tooth Relic, lakeside paths, and lush botanical gardens.Plan Cultural Tour →
-Photo: A.Savin / Wikimedia Commons | Free Art License
-Curated Itineraries
-Popular Tour Packages
-Every journey includes a private air-conditioned vehicle, English-speaking chauffeur guide, and flexible hotel options.
-4 Days / 3 Nights
-Cultural & Hill Country
-• Sigiriya Rock & Dambulla Caves
-• Kandy Sacred Temple & Lake
-• Nuwara Eliya Tea Estate & Train Ride
-• Private A/C Car & Chauffeur Guide
-Inquire via WhatsApp
+  <!-- Tour Packages -->
+  <section class="packages" id="packages">
+    <div class="container">
 
+      <div class="section-title">
+        <h2>Discover Our Tour Packages</h2>
+        <p>
+          Choose a travel experience that suits your time
+          and interests. Custom itineraries are also available.
+        </p>
+      </div>
 
+      <div class="package-grid">
 
-7 Days / 6 Nights • Best Seller
-Classic Island Highlights
-• Sigiriya, Polonnaruwa & Wildlife Safari
-• Kandy, Nuwara Eliya & Ella Bridge
-• Yala National Park Leopard Safari
-• Mirissa Beach & Galle Dutch Fort
-Inquire via WhatsApp
+        <div class="package-card">
+          <h3>4-Day Highlights</h3>
+          <p>
+            Explore popular cultural and scenic destinations
+            with a memorable short trip around Sri Lanka.
+          </p>
+          <a href="#contact" class="btn">Enquire Now</a>
+        </div>
 
+        <div class="package-card">
+          <h3>7-Day Sri Lanka Tour</h3>
+          <p>
+            Experience cultural attractions, hill-country
+            scenery, beautiful beaches and local experiences.
+          </p>
+          <a href="#contact" class="btn">Enquire Now</a>
+        </div>
 
+        <div class="package-card">
+          <h3>Custom Tour</h3>
+          <p>
+            Plan a personalised journey based on your
+            preferred destinations, travel dates and interests.
+          </p>
+          <a href="#contact" class="btn">Plan Your Trip</a>
+        </div>
 
-Tailor-Made • Flexible Days
-Custom Private Tour
-• 100% custom route for your dates
-• Boutique, 4-Star, or 5-Star Stays
-• Airport Pick-up & Drop-off
-• 24/7 Local WhatsApp Assistance
-Request Custom Quote
+      </div>
+    </div>
+  </section>   <!-- Why Choose Us -->
+  <section id="about">
+    <div class="container">
 
-Your Trusted Local Partner
-Why Travel With Us?
-Sri Lanka offers golden coastlines, ancient heritage, misty peaks, wildlife, and warm hospitality. At Explore Sri Lanka, we plan safe, seamless, and memorable private tours tailored to your pace and budget.
-🚗Private Chauffeur GuidesRide safely in modern air-conditioned vehicles with licensed, friendly local drivers.
-🗺️Tailor-Made ItinerariesEvery tour is built around your interests—culture, nature, honeymoon, or family trips.
-💎Transparent PricingFair local rates with zero hidden fees and hand-selected authentic stays.
-📞24/7 On-Trip SupportDirect WhatsApp support from airport arrival until your departure flight.
-Start Your Journey
-Ready For Your Next Adventure?
-Share your travel plans below or message us directly on WhatsApp for a free itinerary within 24 hours.
-Your Name
-Country
-Preferred Duration4 - 5 Days7 Days10 - 14 DaysCustom Duration
-Places you'd like to visit / Special requests
-Send Inquiry via WhatsApp 📲
-Explore Sri Lanka 🇱🇰
-Discover the Pearl of the Indian Ocean
-HomeDestinationsTour PackagesWhy UsContact
-© 2026 Explore Sri Lanka | All Rights Reserved
-💬 Chat on WhatsApp
-<script>function sendToWhatsApp(e){
-e.preventDefault();
-const n=document.getElementById('name').value,c=document.getElementById('country').value,d=document.getElementById('duration').value,m=document.getElementById('message').value;
-const phone="947XXXXXXXX";
-const text = `Hello Explore Sri Lanka!%0A*New Tour Inquiry*%0A*Name:* ${encodeURIComponent(n)}%0A*Country:* ${encodeURIComponent(c)}%0A*Duration:* ${encodeURIComponent(d)}%0A*Details:* ${encodeURIComponent(m)}`;
-window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
-}
-</script>
+      <div class="section-title">
+        <h2>Why Travel With Us?</h2>
+        <p>
+          Discover Sri Lanka with memorable experiences,
+          local knowledge and friendly hospitality.
+        </p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <h3>Local Experiences</h3>
+          <p>
+            Discover authentic Sri Lankan culture,
+            traditions and beautiful hidden places.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Personalised Tours</h3>
+          <p>
+            Enjoy travel plans designed around
+            your interests and preferred destinations.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Beautiful Destinations</h3>
+          <p>
+            Explore ancient heritage sites,
+            scenic mountains and tropical beaches.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Friendly Hospitality</h3>
+          <p>
+            Experience the warmth and friendliness
+            of Sri Lankan hospitality.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Plan Your Sri Lanka Journey</h2>
+        <p>
+          Interested in exploring Sri Lanka?
+          Send us your travel inquiry.
+        </p>
+      </div>
+
+      <form class="contact-form" onsubmit="sendWhatsApp(event)">
+
+        <input
+          type="text"
+          id="visitorName"
+          placeholder="Your Name"
+          required>
+
+        <input
+          type="email"
+          id="visitorEmail"
+          placeholder="Your Email"
+          required>
+
+        <select id="tourChoice" required>
+          <option value="">Select a Tour Package</option>
+          <option value="4-Day Highlights">4-Day Highlights</option>
+          <option value="7-Day Sri Lanka Tour">7-Day Sri Lanka Tour</option>
+          <option value="Custom Tour">Custom Tour</option>
+        </select>
+
+        <textarea
+          id="visitorMessage"
+          placeholder="Tell us about your travel plans..."
+          required></textarea>
+
+        <button type="submit" class="btn">
+          Send Inquiry via WhatsApp
+        </button>
+
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <h3 style="color:#e9bd68; margin-bottom:10px;">
+        Explore Sri Lanka
+      </h3>
+
+      <p>
+        Discover the beauty, culture and unforgettable
+        experiences of the Pearl of the Indian Ocean.
+      </p>
+
+      <p style="margin-top:15px;">
+        © 2026 Explore Sri Lanka. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a
+    href="https://wa.me/947XXXXXXXX"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener">
+    WhatsApp
+  </a>
+
+  <!-- Contact Form Script -->
+  <script>
+    function sendWhatsApp(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("visitorName").value;
+      const email = document.getElementById("visitorEmail").value;
+      const tour = document.getElementById("tourChoice").value;
+      const message = document.getElementById("visitorMessage").value;
+
+      const phoneNumber = "94768185457";
+
+      if (phoneNumber.includes("X")) {
+        alert("Please add your WhatsApp number in the website code first.");
+        return;
+      }
+
+      const text =
+        "Hello! I would like to inquire about a Sri Lanka tour.%0A%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "Email: " + encodeURIComponent(email) + "%0A" +
+        "Tour: " + encodeURIComponent(tour) + "%0A" +
+        "Message: " + encodeURIComponent(message);
+
+      const url = "https://wa.me/" + phoneNumber + "?text=" + text;
+
+      window.open(url, "_blank");
+    }
+  </script>
 
 </body>
 </html>
