@@ -357,4 +357,246 @@
             color: var(--primary-green);
             font-size: 12px;
             font-weight: 600;
-            padding: 4px 12px;
+            padding: 4px 12px; border-radius: 20px;
+margin-bottom: 12px;
+width: fit-content;
+}
+.package-card h3 {
+font-size: 23px;
+color: var(--primary-green);
+margin-bottom: 12px;
+}
+.package-list {
+list-style: none;
+margin: 15px 0 25px 0;
+font-size: 14px;
+color: var(--text-muted);
+}
+.package-list li {
+margin-bottom: 8px;
+padding-left: 20px;
+position: relative;
+}
+.package-list li::before {
+content: "✓";
+position: absolute;
+left: 0;
+color: var(--gold-dark);
+font-weight: bold;
+}
+.btn-book {
+display: block;
+text-align: center;
+background: var(--primary-green);
+color: #ffffff;
+padding: 12px;
+border-radius: 10px;
+text-decoration: none;
+font-weight: 600;
+font-size: 14px;
+transition: background 0.3s;
+}
+.btn-book:hover {
+background: var(--gold-dark);
+color: var(--dark-green);
+}
+/* Why Choose Us / About */
+.about-text {
+max-width: 800px;
+margin: 20px auto 45px auto;
+font-size: 16px;
+line-height: 1.8;
+color: var(--text-muted);
+}
+.features {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+gap: 25px;
+margin-top: 20px;
+}
+.feature {
+background: var(--light-bg);
+padding: 30px 22px;
+border-radius: 14px;
+transition: transform 0.3s;
+}
+.feature:hover {
+transform: translateY(-5px);
+}
+.feature-icon {
+font-size: 32px;
+margin-bottom: 14px;
+}
+.feature h3 {
+color: var(--primary-green);
+font-size: 20px;
+margin-bottom: 10px;
+}
+.feature p {
+font-size: 14px;
+color: var(--text-muted);
+}
+/* Contact & Inquiry Form */
+.contact {
+background: var(--primary-green);
+color: white;
+}
+.contact .section-title {
+color: var(--gold);
+}
+.contact .section-text {
+color: #d6e0dc;
+}
+.inquiry-form {
+max-width: 600px;
+margin: 35px auto 0 auto;
+background: rgba(255, 255, 255, 0.06);
+padding: 30px;
+border-radius: 16px;
+border: 1px solid rgba(233, 189, 104, 0.25);
+text-align: left;
+}
+.form-group {
+margin-bottom: 16px;
+}
+.form-group label {
+display: block;
+font-size: 13px;
+margin-bottom: 6px;
+color: var(--gold);
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+width: 100%;
+padding: 12px 14px;
+border-radius: 8px;
+border: none;
+font-family: 'Poppins', sans-serif;
+font-size: 14px;
+outline: none;
+}
+.submit-btn {
+width: 100%;
+padding: 14px;
+background: linear-gradient(135deg, #f5d58a, #d9a441);
+color: var(--dark-green);
+border: none;
+border-radius: 8px;
+font-weight: 700;
+font-size: 15px;
+cursor: pointer;
+transition: 0.3s;
+}
+.submit-btn:hover {
+background: #ffffff;
+}
+/* Footer */
+footer {
+background: var(--dark-green);
+color: white;
+padding: 50px 20px 30px 20px;
+text-align: center;
+}
+footer h3 {
+font-size: 26px;
+color: var(--gold);
+margin-bottom: 8px;
+}
+.footer-links {
+margin: 22px 0;
+}
+.footer-links a {
+color: #d6e0dc;
+text-decoration: none;
+margin: 0 14px;
+font-size: 14px;
+transition: color 0.3s;
+}
+.footer-links a:hover {
+color: var(--gold);
+}
+.copyright {
+font-size: 12px;
+margin-top: 25px;
+color: #8a9993;
+}
+/* Floating WhatsApp Button */
+.whatsapp {
+position: fixed;
+bottom: 24px;
+right: 24px;
+z-index: 999;
+background: #25d366;
+color: white;
+padding: 13px 22px;
+border-radius: 50px;
+text-decoration: none;
+font-weight: 600;
+font-size: 14px;
+box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+display: flex;
+align-items: center;
+gap: 8px;
+transition: transform 0.3s;
+}
+.whatsapp:hover {
+transform: scale(1.05);
+}
+/* Mobile Responsive */
+@media(max-width: 768px) {
+header {
+flex-direction: column;
+gap: 14px;
+padding: 16px 5%;
+}
+nav {
+gap: 15px;
+flex-wrap: wrap;
+justify-content: center;
+}
+.hero h1 {
+font-size: 36px;
+}
+.hero p {
+font-size: 15px;
+}
+section {
+padding: 60px 6%;
+}
+.section-title {
+font-size: 30px;
+}
+}
+
+
+Explore Sri Lanka
+
+Home
+Destinations
+Tour Packages
+Why Us
+Plan Your Trip
+
+Authentic Island Experiences
+Welcome to Sri Lanka
+The Pearl of the Indian Ocean
+Discover ancient royal cities, misty tea plantations, thrilling wildlife safaris, and golden tropical beaches with personalized local hospitality.
+View Tour Packages
+Explore Destinations
+
+Photo: Wimukthi Bandara |
+Wikimedia Commons |
+CC BY-SA 4.0
+
+Iconic Locations
+Popular Destinations
+From UNESCO World Heritage sites to serene coastal escapes, explore the wonders of Sri Lanka.
+Sigiriya
+Climb the iconic 5th-century Lion Rock fortress surrounded by ancient water gardens and breathtaking jungle views.
+Explore Sigiriya →
+Photo: Randeepa Dhanarathna / Wikimedia Commons | CC BY-SA 4.0
+Ella
+Experience scenic train rides, the famous Nine Arch Bridge, Little Adam's Peak, and lush green mountain valleys.
+Explore Ella →
+Photo: Janith Pramuditha / Wikimedia Commons | CC BY-SA 4.0
