@@ -188,6 +188,4 @@ function sendToWhatsApp(e){
 e.preventDefault();
 const n=document.getElementById('name').value,c=document.getElementById('country').value,d=document.getElementById('duration').value,m=document.getElementById('message').value;
 const phone="947XXXXXXXX";
-const text=Hello Explore Sri Lanka!%0A*New Tour Inquiry*%0A*Name:* ${encodeURIComponent(n)}%0A*Country:* ${encodeURIComponent(c)}%0A*Duration:* ${encodeURIComponent(d)}%0A*Details:* ${encodeURIComponent(m)};
-window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
-}
+const text = `Hello Explore Sri Lanka!%0A*New Tour Inquiry*%0A*Name:* ${encodeURIComponent(n)}%0A*Country:* ${encodeURIComponent(c)}%0A*Duration:* ${encodeURIComponent(d)}%0A*Details:* ${encodeURIComponent(m)}`;
