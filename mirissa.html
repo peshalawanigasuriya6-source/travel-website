@@ -1,1 +1,500 @@
-(Need provide complete code; image remote Unsplash URLs; navigation; use safe image urls known photo IDs maybe reliable: photo-1519046904884-53103b34b206 beach, photo-1500375592092-40eb2168fd21 sea, photo-1507525428034-b723cf961d3e beach, photo-1510414842594-a61c69b5ae57. User teen, travel site content okay. Build CSS cards with images. links. use remote Unsplash. But image generation not requested. writing block? Code is excluded. Need code fence.)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mirissa & South Coast | Explore Sri Lanka</title>
+
+<meta name="description" content="Discover Mirissa and Sri Lanka's beautiful southern coast. Explore beaches, coconut palm views, coastal towns and tropical experiences.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f8f4;
+    color: #24352e;
+    line-height: 1.7;
+}
+
+header {
+    background: #123b32;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #e9bd68;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #e9bd68;
+}
+
+.hero {
+    min-height: 550px;
+    background:
+    linear-gradient(rgba(0,0,0,0.38), rgba(0,0,0,0.48)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 58px;
+    color: #e9bd68;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e9bd68;
+    color: #123b32;
+    padding: 12px 27px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    color: #123b32;
+    font-size: 35px;
+}
+
+.section-title p {
+    color: #68766e;
+    margin-top: 8px;
+}
+
+.intro {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    font-size: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #123b32;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #65736b;
+}
+
+.highlight {
+    background: #123b32;
+    color: white;
+}
+
+.highlight .section-title h2 {
+    color: #e9bd68;
+}
+
+.highlight .section-title p {
+    color: #e1e9e3;
+}
+
+.highlight .card {
+    background: #1b4b3e;
+    border: 1px solid rgba(233,189,104,0.25);
+}
+
+.highlight .card h3 {
+    color: #e9bd68;
+}
+
+.highlight .card p {
+    color: #edf2ee;
+}
+
+.itinerary {
+    max-width: 850px;
+    margin: auto;
+}
+
+.day {
+    background: white;
+    padding: 23px;
+    margin-bottom: 18px;
+    border-left: 5px solid #e9bd68;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.day h3 {
+    color: #123b32;
+    margin-bottom: 8px;
+}
+
+.cta {
+    text-align: center;
+    background: #e9bd68;
+}
+
+.cta h2 {
+    font-family: 'Playfair Display', serif;
+    color: #123b32;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    margin-bottom: 22px;
+}
+
+.cta .btn {
+    background: #123b32;
+    color: white;
+}
+
+footer {
+    background: #123b32;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        min-height: 430px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">Explore Sri Lanka</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="sigiriya.html">Sigiriya</a>
+        <a href="ella.html">Ella</a>
+        <a href="nuwara-eliya.html">Nuwara Eliya</a>
+        <a href="kandy.html">Kandy</a>
+        <a href="mirissa.html">Mirissa</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Mirissa & South Coast</h1>
+        <p>Discover Tropical Beaches and Coastal Paradise</p>
+        <p>Experience golden beaches, beautiful ocean views and the relaxing charm of Sri Lanka's southern coast.</p>
+        <a href="#explore" class="btn">Explore South Coast</a>
+    </div>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>Welcome to Mirissa</h2>
+        <p>Where tropical beauty meets the Indian Ocean.</p>
+    </div>
+
+    <div class="intro">
+        <p>
+        Mirissa is one of Sri Lanka's most beautiful coastal destinations.
+        Famous for its golden sandy beaches, palm-lined shores and
+        beautiful ocean scenery, it is a wonderful place to relax
+        and experience the island's southern coastal lifestyle.
+        </p>
+        <br>
+        <p>
+        From peaceful beach walks to exploring historic coastal towns,
+        the South Coast offers unforgettable experiences for visitors.
+        </p>
+    </div>
+</section>
+
+<section id="explore">
+    <div class="section-title">
+        <h2>Top Attractions in the South Coast</h2>
+        <p>Explore beautiful places along Sri Lanka's southern shoreline.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+            alt="Beautiful tropical beach" loading="lazy">
+            <div class="card-content">
+                <h3>Mirissa Beach</h3>
+                <p>
+                Enjoy golden sand, beautiful ocean views and
+                a relaxing atmosphere at this popular beach destination.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80"
+            alt="Palm trees and tropical beach" loading="lazy">
+            <div class="card-content">
+                <h3>Coconut Tree Hill</h3>
+                <p>
+                Discover a famous coastal viewpoint with
+                beautiful palm trees and panoramic ocean scenery.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80"
+            alt="Ocean waves" loading="lazy">
+            <div class="card-content">
+                <h3>Secret Beach</h3>
+                <p>
+                Enjoy a quieter coastal atmosphere and
+                explore the natural beauty of this small beach.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=900&q=80"
+            alt="Beautiful beach scenery" loading="lazy">
+            <div class="card-content">
+                <h3>Weligama Bay</h3>
+                <p>
+                Explore the beautiful bay, coastal scenery
+                and the relaxed atmosphere of Weligama.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=900&q=80"
+            alt="Historic coastal town" loading="lazy">
+            <div class="card-content">
+                <h3>Galle Fort</h3>
+                <p>
+                Discover colonial architecture, historic streets,
+                charming cafés and the heritage of this coastal town.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=900&q=80"
+            alt="Tropical nature" loading="lazy">
+            <div class="card-content">
+                <h3>Unawatuna Beach</h3>
+                <p>
+                Enjoy another beautiful coastal destination
+                with tropical scenery and a peaceful atmosphere.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="highlight">
+    <div class="section-title">
+        <h2>Why Visit the South Coast?</h2>
+        <p>Experience the tropical charm of Sri Lanka.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-content">
+                <h3>Beautiful Beaches</h3>
+                <p>Discover golden sandy beaches and stunning ocean views.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>Coastal Culture</h3>
+                <p>Explore fishing villages, local food and southern traditions.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>Natural Beauty</h3>
+                <p>Enjoy palm trees, tropical landscapes and beautiful sunsets.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>Suggested 3-Day South Coast Tour</h2>
+        <p>A wonderful coastal journey.</p>
+    </div>
+
+    <div class="itinerary">
+
+        <div class="day">
+            <h3>Day 01 – Mirissa</h3>
+            <p>
+            • Explore Mirissa Beach.<br>
+            • Visit Coconut Tree Hill.<br>
+            • Discover the local coastal atmosphere.<br>
+            • Enjoy the sunset by the beach.
+            </p>
+        </div>
+
+        <div class="day">
+            <h3>Day 02 – Weligama & Unawatuna</h3>
+            <p>
+            • Visit Weligama Bay.<br>
+            • Explore Unawatuna Beach.<br>
+            • Enjoy the beautiful coastal scenery.<br>
+            • Discover local restaurants and shops.
+            </p>
+        </div>
+
+        <div class="day">
+            <h3>Day 03 – Galle</h3>
+            <p>
+            • Explore historic Galle Fort.<br>
+            • Discover colonial architecture.<br>
+            • Visit charming streets and cafés.<br>
+            • Enjoy the beautiful ocean views.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Ready to Explore the South Coast?</h2>
+    <p>Let us help you plan a memorable journey through Sri Lanka.</p>
+    <a href="index.html#contact" class="btn">Plan Your Journey</a>
+</section>
+
+<footer>
+    <p>© 2026 Explore Sri Lanka | Discover Paradise</p>
+    <p>Discover the beauty of Sri Lanka with us.</p>
+</footer>
+
+</body>
+</html>
