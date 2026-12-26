@@ -6,39 +6,33 @@
 
 <title>Sigiriya Travel Guide | Explore Sri Lanka</title>
 
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #f5f8f4;
-    color: #333;
-}
+<meta name="description" content="Discover Sigiriya Rock Fortress, ancient gardens, historical attractions, accommodation and travel experiences in Sri Lanka.">
 
-.hero h1,
-.section-title,
-.logo {
-    font-family: 'Playfair Display', serif;
-}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-.section-title {
-    color: #123b32;
-    font-size: 34px;
-    margin-bottom: 25px;
-}<style>
+<style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    color: #26352f;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f8f4;
+    color: #24352e;
     line-height: 1.7;
 }
 
 header {
     background: #123b32;
-    color: white;
-    padding: 22px 8%;
+    padding: 18px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -47,20 +41,34 @@ header {
 
 .logo {
     color: #e9bd68;
+    font-family: 'Playfair Display', serif;
     font-size: 25px;
-    font-weight: bold;
-}
-
-header a {
-    color: white;
+    font-weight: 700;
     text-decoration: none;
 }
 
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #e9bd68;
+}
+
 .hero {
-    min-height: 480px;
+    min-height: 570px;
     background:
-    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
-    url('https://commons.wikimedia.org/wiki/Special:FilePath/The_Sigiriya_Rock_Fortress.jpg');
+    linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1588598198321-9735fd524b0b?auto=format&fit=crop&w=1800&q=85");
+
     background-size: cover;
     background-position: center;
     display: flex;
@@ -68,16 +76,39 @@ header a {
     align-items: center;
     text-align: center;
     color: white;
-    padding: 30px;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
 }
 
 .hero h1 {
-    font-size: 50px;
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    color: #e9bd68;
     margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 19px;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e9bd68;
+    color: #123b32;
+    padding: 12px 27px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
 }
 
 section {
@@ -85,114 +116,283 @@ section {
 }
 
 .section-title {
-    color: #123b32;
-    font-size: 32px;
-    margin-bottom: 20px;
     text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    color: #123b32;
+    font-size: 35px;
+}
+
+.section-title p {
+    color: #68766e;
+    margin-top: 8px;
+}
+
+.section-title h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 3px;
+    background: #e9bd68;
+    margin: 12px auto 0;
+    border-radius: 5px;
 }
 
 .intro {
-    text-align: center;
     max-width: 900px;
     margin: auto;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
-    margin-top: 35px;
-}
-
-.gallery > div {
-    background: #ffffff;
-    padding: 22px;
-    border-radius: 16px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.gallery > div:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-}
-
-.gallery img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 12px;
-}
-
-.gallery h3 {
-    color: #123b32;
-    margin: 12px 0;
-    font-size: 19px;
-}
-
-.gallery p {
-    color: #666;
-    line-height: 1.7;
+    text-align: center;
     font-size: 15px;
 }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #123b32;
+    font-family: 'Playfair Display',serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #65736b;
+    font-size: 14px;
+}
+
 .history {
-    background: #f3f5ef;
+    background: #edf3ed;
 }
 
 .history-content {
-    max-width: 950px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.highlight {
+    background: #123b32;
+}
+
+.highlight .section-title h2 {
+    color: #e9bd68;
+}
+
+.highlight .section-title p {
+    color: #e1e9e3;
+}
+
+.highlight .card {
+    background: #1b4b3e;
+    border: 1px solid rgba(233,189,104,.25);
+}
+
+.highlight .card h3 {
+    color: #e9bd68;
+}
+
+.highlight .card p {
+    color: #edf2ee;
+}
+
+/* ACCOMMODATION */
+
+.accommodation {
+    background: #edf3ed;
+}
+
+.stay-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.stay-card:hover {
+    transform: translateY(-5px);
+}
+
+.stay-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.stay-content {
+    padding: 23px;
+}
+
+.stay-content h3 {
+    font-family: 'Playfair Display',serif;
+    color: #123b32;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.stay-content p {
+    color: #65736b;
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.stay-tag {
+    display: inline-block;
+    background: #f8edda;
+    color: #76551d;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.stay-btn {
+    display: inline-block;
+    background: #123b32;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.stay-btn:hover {
+    background: #e9bd68;
+    color: #123b32;
+}
+
+.stay-note {
+    text-align: center;
+    max-width: 800px;
+    margin: 30px auto 0;
+    color: #68766e;
+    font-size: 13px;
+}
+
+/* ITINERARY */
+
+.itinerary {
+    max-width: 850px;
     margin: auto;
 }
 
-.tips {
-    background: #f3f5ef;
+.day {
+    background: white;
+    padding: 23px;
+    margin-bottom: 18px;
+    border-left: 5px solid #e9bd68;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
 }
 
-.tips ul {
-    max-width: 750px;
-    margin: auto;
-    padding-left: 25px;
+.day h3 {
+    color: #123b32;
+    margin-bottom: 8px;
+}
+
+/* TRAVEL INFORMATION */
+
+.info-card {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.info-card h3 {
+    color: #123b32;
+    font-family: 'Playfair Display',serif;
+    margin-bottom: 10px;
+}
+
+/* CTA */
+
+.cta {
+    text-align: center;
+    background: #e9bd68;
+}
+
+.cta h2 {
+    font-family: 'Playfair Display',serif;
+    color: #123b32;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    margin-bottom: 22px;
+}
+
+.cta .btn {
+    background: #123b32;
+    color: white;
 }
 
 footer {
-    background: #09251f;
+    background: #123b32;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 25px 15px;
+    font-size: 13px;
 }
 
-.button {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 12px 28px;
-    background: #e9bd68;
-    color: #123b32;
-    text-decoration: none;
-    border-radius: 25px;
-    font-weight: bold;
-}section {
-    background: #ffffff;
-    padding: 70px 8%;
-}
+@media(max-width:600px) {
 
-section:nth-of-type(even) {
-    background: #f3f5ef;
-}
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
 
-.section-title {
-    position: relative;
-    padding-bottom: 18px;
-    margin-bottom: 30px;
-}
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
 
-.section-title::after {
-    content: "";
-    display: block;
-    width: 75px;
-    height: 3px;
-    background: #e9bd68;
-    margin: 14px auto 0;
-    border-radius: 5px;
+    .hero {
+        min-height: 430px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 29px;
+    }
 }
 </style>
 </head>
@@ -200,20 +400,49 @@ section:nth-of-type(even) {
 <body>
 
 <header>
-    <div class="logo">Explore Sri Lanka</div>
-    <a href="index.html">← Back to Home</a>
+
+    <a href="index.html" class="logo">Explore Sri Lanka</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="sigiriya.html">Sigiriya</a>
+        <a href="ella.html">Ella</a>
+        <a href="nuwara-eliya.html">Nuwara Eliya</a>
+        <a href="kandy.html">Kandy</a>
+        <a href="mirissa.html">Mirissa</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+
 </header>
 
-<div class="hero">
-    <div>
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
         <h1>Discover Sigiriya</h1>
+
         <p>Explore the Ancient Wonder of Sri Lanka</p>
+
+        <p>Discover ancient history, magnificent landscapes and unforgettable cultural experiences.</p>
+
+        <a href="#attractions" class="btn">Explore Sigiriya</a>
+
     </div>
-</div>
+
+</section>
+
+<!-- INTRODUCTION -->
 
 <section>
+
+    <div class="section-title">
+        <h2>The Magnificent Sigiriya</h2>
+        <p>A UNESCO World Heritage Site</p>
+    </div>
+
     <div class="intro">
-        <h2 class="section-title">The Magnificent Sigiriya</h2>
 
         <p>
         Sigiriya, also known as Lion Rock, is one of Sri Lanka's
@@ -223,17 +452,28 @@ section:nth-of-type(even) {
         gardens, ancient paintings and incredible views.
         </p>
 
+        <br>
+
         <p>
-        Sigiriya was declared a UNESCO World Heritage Site in 1982.
-        It is an outstanding example of ancient Sri Lankan
-        architecture, engineering and artistic achievement.
+        Declared a UNESCO World Heritage Site in 1982,
+        Sigiriya represents the outstanding architectural,
+        engineering and artistic achievements of ancient Sri Lanka.
         </p>
+
     </div>
+
 </section>
 
+<!-- HISTORY -->
+
 <section class="history">
+
     <div class="history-content">
-        <h2 class="section-title">History of Sigiriya</h2>
+
+        <div class="section-title">
+            <h2>History of Sigiriya</h2>
+            <p>A remarkable story from ancient Sri Lanka</p>
+        </div>
 
         <p>
         Sigiriya became the royal capital during the reign of
@@ -242,242 +482,326 @@ section:nth-of-type(even) {
         on top of the massive rock.
         </p>
 
+        <br>
+
         <p>
         The surrounding area included defensive walls, moats,
         water gardens and carefully planned landscapes.
         Today, these remains provide a fascinating glimpse
         into the achievements of ancient Sri Lankan civilization.
         </p>
+
     </div>
+
 </section>
+
+<!-- ATTRACTIONS -->
+
+<section id="attractions">
+
+    <div class="section-title">
+        <h2>Explore the Highlights</h2>
+        <p>Discover the wonders of the ancient fortress.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya_0211.jpg" alt="Sigiriya Water Gardens" loading="lazy">
+
+            <div class="card-content">
+                <h3>Water Gardens</h3>
+                <p>Discover the ancient gardens, pools, fountains and impressive water engineering systems.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apsara_paintings,_Sigiriya_(7567488538).jpg" alt="Sigiriya Frescoes" loading="lazy">
+
+            <div class="card-content">
+                <h3>Ancient Frescoes</h3>
+                <p>Admire the famous paintings that demonstrate the artistic talent of ancient Sri Lanka.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lions_Paw,_Sigirya.jpg" alt="Lion Paw Terrace" loading="lazy">
+
+            <div class="card-content">
+                <h3>Lion's Paw Terrace</h3>
+                <p>See the impressive stone lion paws at the entrance to the upper fortress.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sigiriya_Rock_Fortress.jpg" alt="Sigiriya Rock Fortress" loading="lazy">
+
+            <div class="card-content">
+                <h3>The Summit</h3>
+                <p>Explore the remains of the ancient royal palace and enjoy spectacular views.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NEARBY ATTRACTIONS -->
+
+<section class="highlight">
+
+    <div class="section-title">
+        <h2>Nearby Attractions</h2>
+        <p>Discover more beautiful places around Sigiriya.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pidurangala_and_Sigiriya.jpg" alt="Pidurangala Rock" loading="lazy">
+
+            <div class="card-content">
+                <h3>Pidurangala Rock</h3>
+                <p>Enjoy panoramic views of Sigiriya Rock and the surrounding landscape.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rangiri_Dambulla_Temple.jpg" alt="Dambulla Cave Temple" loading="lazy">
+
+            <div class="card-content">
+                <h3>Dambulla Cave Temple</h3>
+                <p>Discover ancient Buddhist paintings, statues and historic cave temples.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Minneriya_National_Park,_herd_of_elephants_with_lake.jpg" alt="Minneriya National Park" loading="lazy">
+
+            <div class="card-content">
+                <h3>Minneriya National Park</h3>
+                <p>Explore Sri Lankan wildlife and enjoy a memorable nature experience.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACCOMMODATION -->
+
+<section class="accommodation" id="accommodation">
+
+    <div class="section-title">
+        <h2>Where to Stay in Sigiriya</h2>
+        <p>Find a comfortable place for your holiday.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="stay-card">
+
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80" alt="Resort swimming pool" loading="lazy">
+
+            <div class="stay-content">
+
+                <span class="stay-tag">Nature & Relaxation</span>
+
+                <h3>Resorts & Hotels</h3>
+
+                <p>
+                Discover comfortable hotels and resorts
+                surrounded by beautiful tropical landscapes.
+                Enjoy relaxing facilities and convenient access
+                to nearby attractions.
+                </p>
+
+                <a href="index.html#contact" class="stay-btn">Send an Inquiry</a>
+
+            </div>
+
+        </div>
+
+        <div class="stay-card">
+
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80" alt="Private villa" loading="lazy">
+
+            <div class="stay-content">
+
+                <span class="stay-tag">Private Accommodation</span>
+
+                <h3>Villas & Boutique Stays</h3>
+
+                <p>
+                Explore private villas and boutique-style
+                accommodation for a peaceful holiday
+                experience close to nature.
+                </p>
+
+                <a href="index.html#contact" class="stay-btn">Send an Inquiry</a>
+
+            </div>
+
+        </div>
+
+        <div class="stay-card">
+
+            <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=900&q=80" alt="Guest house accommodation" loading="lazy">
+
+            <div class="stay-content">
+
+                <span class="stay-tag">Budget Friendly</span>
+
+                <h3>Guest Houses</h3>
+
+                <p>
+                Discover welcoming guest houses and
+                affordable accommodation options
+                for travellers visiting Sigiriya.
+                </p>
+
+                <a href="index.html#contact" class="stay-btn">Send an Inquiry</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="stay-note">
+    Accommodation categories are provided as a guide.
+    Availability, facilities and prices should be confirmed directly with each property.
+    </p>
+
+</section>
+
+<!-- ITINERARY -->
 
 <section>
-    <h2 class="section-title">Explore the Highlights</h2>
 
-    <div class="gallery">
+    <div class="section-title">
+        <h2>Suggested 2-Day Sigiriya Tour</h2>
+        <p>Enjoy a memorable journey through the Cultural Triangle.</p>
+    </div>
 
-       <div>
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya_0211.jpg"
-    alt="Sigiriya Rock viewed from the Water Gardens">
-    <h3>Water Gardens</h3>
-    <p>
-    Discover the ancient gardens, pools, fountains
-    and impressive water engineering systems.
-    </p>
-</div> 
+    <div class="itinerary">
 
-        <div>
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apsara_paintings,_Sigiriya_(7567488538).jpg"
-            alt="Sigiriya Frescoes">
-            <h3>Ancient Frescoes</h3>
+        <div class="day">
+
+            <h3>Day 01 – Discover Sigiriya</h3>
+
             <p>
-            Admire the famous paintings that demonstrate
-            the artistic talent of ancient Sri Lanka.
+            • Explore the ancient Sigiriya Rock Fortress.<br>
+            • Discover the Water Gardens.<br>
+            • Learn about the ancient history and frescoes.<br>
+            • Enjoy the surrounding countryside.
             </p>
+
         </div>
 
-        <div>
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lions_Paw%2C_Sigirya.jpg"
-     alt="Lion's Paw Terrace at Sigiriya">
-            <h3>Lion's Paw Terrace</h3>
-            <p>
-            See the impressive stone lion paws at the
-            entrance to the upper fortress.
-            </p>
-        </div>
+        <div class="day">
 
-        <div>
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sigiriya_Rock_Fortress.jpg"
-            alt="Sigiriya Rock">
-            <h3>The Summit</h3>
+            <h3>Day 02 – Explore the Surroundings</h3>
+
             <p>
-            Explore the remains of the ancient royal palace
-            and enjoy spectacular views.
+            • Visit Dambulla Cave Temple.<br>
+            • Discover the beautiful surroundings of Pidurangala.<br>
+            • Explore local villages and traditional culture.<br>
+            • Enjoy the natural beauty of the region.
             </p>
+
         </div>
 
     </div>
-</section>
-
-<section class="tips">
-    <h2 class="section-title">Travel Tips</h2>
-
-    <ul>
-        <li>Start your visit early in the morning.</li>
-        <li>Wear comfortable walking shoes.</li>
-        <li>Carry sufficient drinking water.</li>
-        <li>Wear suitable sun protection.</li>
-        <li>Follow official visitor safety instructions.</li>
-        <li>Respect the historical site and its environment.</li>
-    </ul>
-<section class="tips">
-
-    <h2 class="section-title">Visitor Information</h2>
-
-    <h2 class="section-title">How to Reach Sigiriya</h2>
-
-    <h3>From Colombo</h3>
-    <p>
-        Travel from Colombo towards Dambulla via
-        Kurunegala. Continue from Dambulla to
-        Sigiriya by road. Private vehicles and
-        public transport are available.
-    </p>
-
-    <h3>From Dambulla</h3>
-    <p>
-        Sigiriya is approximately 17 km from
-        Dambulla. You can travel by bus, tuk-tuk
-        or taxi.
-    </p>
-
-    <h3>By Public Transport</h3>
-    <p>
-        Take a bus to Dambulla from major towns.
-        From Dambulla, use local transport to
-        reach Sigiriya.
-    </p>
-
-    <h3>By Private Vehicle or Taxi</h3>
-    <p>
-        Private vehicles and taxis offer a
-        convenient way to reach Sigiriya and
-        explore nearby attractions.
-    </p>
-
-    <h3>Travel Tips</h3>
-    <p>
-        Plan your journey in advance, check
-        transport availability, carry drinking
-        water and allow enough time for sightseeing.
-    </p>
 
 </section>
-<section class="tips">
-    <h2 class="section-title">Nearby Attractions</h2>
 
-    <h3>Pidurangala Rock</h3>
-    <p>Enjoy beautiful panoramic views of Sigiriya Rock and the surrounding landscape.</p>
+<!-- VISITOR INFORMATION -->
 
-    <h3>Dambulla Cave Temple</h3>
-    <p>Discover ancient Buddhist paintings, statues and historic cave temples.</p>
+<section class="history">
 
-    <h3>Minneriya National Park</h3>
-    <p>Explore Sri Lanka's wildlife and enjoy a memorable nature experience.</p>
-</section>   <div class="gallery">
-
-   <div>
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pidurangala_and_Sigiriya.jpg"
-         alt="Pidurangala Rock and Sigiriya Rock">
-    <h3>Pidurangala Rock</h3>
-</div>
-
-    <div>
-       <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rangiri_Dambulla_Temple.jpg"
-     alt="Rangiri Dambulla Temple and Rock">
-        <h3>Dambulla Cave Temple</h3>
+    <div class="section-title">
+        <h2>Visitor Information</h2>
+        <p>Useful information to plan your visit.</p>
     </div>
 
-    <div>
-       <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Minneriya_National_Park,_herd_of_elephants_with_lake.jpg"
-     alt="Elephant herd at Minneriya National Park">
-        <h3>Minneriya National Park</h3>
+    <div class="cards">
+
+        <div class="info-card">
+            <h3>Opening Hours</h3>
+            <p>Check the latest official visitor opening hours before planning your visit.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Entrance Tickets</h3>
+            <p>Ticket prices and visitor arrangements may change. Check current official ticket information.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Best Time to Visit</h3>
+            <p>Early morning is a popular time to explore Sigiriya and enjoy the surrounding scenery.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>How Long to Spend</h3>
+            <p>Allow around 2–3 hours for the fortress visit, depending on your pace and visitor conditions.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>How to Get There</h3>
+            <p>Sigiriya is located near Dambulla. Visitors can travel by private vehicle, bus or local transport.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>What to Bring</h3>
+            <p>Bring drinking water, comfortable shoes, sun protection and a camera for your journey.</p>
+        </div>
+
     </div>
 
-</div>
-
-<div class="gallery">
-
-    <div>
-        <h3>Opening Hours</h3>
-        <p>
-            Sigiriya Rock Fortress is generally open
-            daily. Check the latest opening hours
-            before planning your visit.
-        </p>
-    </div>
-
-    <div>
-        <h3>Entrance Tickets</h3>
-        <p>
-            Entrance tickets are available for local
-            and foreign visitors. Ticket prices may
-            vary. Check the official ticket information
-            before your visit.
-        </p>
-    </div>
-
-    <div>
-        <h3>Best Time to Visit</h3>
-        <p>
-            Early morning is an excellent time to
-            explore Sigiriya. The weather is usually
-            cooler and the scenery is beautiful.
-        </p>
-    </div>
-
-    <div>
-        <h3>How Long to Spend</h3>
-        <p>
-            Allow around 2–3 hours to explore the
-            gardens, climb the rock fortress and
-            enjoy the beautiful summit views.
-        </p>
-    </div>
-
-    <div>
-        <h3>How to Get There</h3>
-        <p>
-            Sigiriya is located near Dambulla in
-            Sri Lanka's Cultural Triangle. Visitors
-            can travel by private vehicle, bus or
-            tuk-tuk from nearby towns.
-        </p>
-    </div>
-
-    <div>
-        <h3>What to Bring</h3>
-        <p>
-            Bring drinking water, comfortable shoes,
-            a hat, sunscreen and a camera for your
-            journey.
-        </p>
-    </div>
-
-    <div>
-        <h3>Travel Tips</h3>
-        <p>
-            Start your climb early, follow visitor
-            instructions, stay hydrated and respect
-            the historical surroundings.
-        </p>
-    </div>
-
-    <div>
-        <h3>Nearby Attractions</h3>
-        <p>
-            Discover Pidurangala Rock, Dambulla Cave
-            Temple and Minneriya National Park
-            during your visit to the area.
-        </p>
-    </div>
-
-</div>
 </section>
 
-<section style="text-align:center;">
-    <h2 class="section-title">Discover More of Sri Lanka</h2>
+<!-- TRAVEL TIPS -->
 
-    <p>
-    Continue exploring the beautiful island
-    with Explore Sri Lanka.
-    </p>
+<section>
 
-    <a href="index.html" class="button">Back to Home</a>
+    <div class="section-title">
+        <h2>Travel Tips</h2>
+        <p>Make your visit comfortable and enjoyable.</p>
+    </div>
+
+    <div class="intro">
+
+        <p>
+        • Start your visit early in the day.<br>
+        • Wear comfortable walking shoes.<br>
+        • Carry sufficient drinking water.<br>
+        • Follow official visitor safety instructions.<br>
+        • Respect the historical site and its environment.<br>
+        • Check weather and visitor information before travelling.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>Ready to Explore Sigiriya?</h2>
+
+    <p>Let us help you plan a memorable journey through Sri Lanka.</p>
+
+    <a href="index.html#contact" class="btn">Plan Your Journey</a>
+
 </section>
 
 <footer>
-    <p>© 2026 Explore Sri Lanka | All Rights Reserved</p>
+
+    <p>© 2026 Explore Sri Lanka | Discover Paradise</p>
+    <p>Discover the beauty of Sri Lanka with us.</p>
+
 </footer>
 
 </body>
