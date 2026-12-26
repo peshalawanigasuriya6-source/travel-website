@@ -1,118 +1,177 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Explore Ella | Explore Sri Lanka</title>
+
+<title>Ella Travel Guide | Explore Sri Lanka</title>
+
+<meta name="description" content="Discover Ella, Sri Lanka. Explore Nine Arch Bridge, Ella Rock, Little Adam's Peak, Ravana Falls, accommodation and travel experiences.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    font-family: 'Segoe UI', Arial, sans-serif;
-    line-height: 1.8;
-    background: #f1f6f0;
-    color: #333;
+html {
+    scroll-behavior: smooth;
 }
 
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f8f4;
+    color: #24352e;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
 header {
-    background: #173f35;
-    color: white;
-    padding: 22px;
-    text-align: center;
+    background: #123b32;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #e9bd68;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
 }
 
 nav {
-    background: #245849;
-    padding: 15px;
-    text-align: center;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
-    font-weight: bold;
+    font-size: 13px;
 }
 
 nav a:hover {
-    color: #e4c47c;
+    color: #e9bd68;
 }
 
+/* HERO */
+
 .hero {
-    min-height: 420px;
+    min-height: 570px;
     background:
-    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)),
-    url("https://images.unsplash.com/photo-1683604393958-df0bef54870a?auto=format&fit=crop&w=1800&q=85");
+        linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.55)),
+        url("https://images.unsplash.com/photo-1683604393958-df0bef54870a?auto=format&fit=crop&w=1800&q=85");
     background-size: cover;
     background-position: center;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     text-align: center;
     color: white;
-    padding: 30px;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
 }
 
 .hero h1 {
-    font-size: 48px;
-    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    color: #e9bd68;
+    margin-bottom: 15px;
 }
 
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 25px 20px;
+.hero p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e9bd68;
+    color: #123b32;
+    padding: 12px 27px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 65px 8%;
 }
 
 .section-title {
-    color: #174d36;
-    font-size: 30px;
     text-align: center;
-    margin-bottom: 25px;
-    padding-bottom: 12px;
-    border-bottom: 3px solid #c5a66a;
+    margin-bottom: 35px;
 }
 
-.info {
-    background: white;
-    padding: 35px;
-    margin: 30px 0;
-    border-radius: 18px;
-    box-shadow: 0 6px 22px rgba(0,0,0,.07);
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    color: #123b32;
+    font-size: 35px;
 }
 
-.info h3 {
-    color: #27734e;
-    margin-top: 25px;
+.section-title p {
+    color: #68766e;
+    margin-top: 8px;
 }
 
-.info p,
-.info li {
-    font-size: 16px;
-    color: #555;
+.section-title h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 3px;
+    background: #e9bd68;
+    margin: 12px auto 0;
+    border-radius: 5px;
 }
 
-.gallery {
+.intro {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* CARDS */
+
+.cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 25px;
 }
 
 .card {
     background: white;
-    border-radius: 15px;
+    border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 5px 18px rgba(0,0,0,.10);
-    transition: transform .3s ease;
-    padding-bottom: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.07);
+    transition: .3s;
 }
 
 .card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-5px);
 }
 
 .card img {
@@ -122,52 +181,271 @@ nav a:hover {
     display: block;
 }
 
-.card h3,
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #123b32;
+    font-family: 'Playfair Display',serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
 .card p {
-    padding: 0 16px;
+    color: #65736b;
+    font-size: 14px;
+    margin-bottom: 10px;
 }
 
-.button {
+.photo-credit {
+    font-size: 11px !important;
+    padding: 5px 12px;
+    margin: 0 !important;
+    background: #f5f8f4;
+}
+
+/* HISTORY */
+
+.history {
+    background: #edf3ed;
+}
+
+.history-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+/* HIGHLIGHTS */
+
+.highlight {
+    background: #123b32;
+}
+
+.highlight .section-title h2 {
+    color: #e9bd68;
+}
+
+.highlight .section-title p {
+    color: #e1e9e3;
+}
+
+.highlight .card {
+    background: #1b4b3e;
+    border: 1px solid rgba(233,189,104,.25);
+}
+
+.highlight .card h3 {
+    color: #e9bd68;
+}
+
+.highlight .card p {
+    color: #edf2ee;
+}
+
+/* ACCOMMODATION */
+
+.accommodation {
+    background: #edf3ed;
+}
+
+.stay-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.stay-card:hover {
+    transform: translateY(-5px);
+}
+
+.stay-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.stay-content {
+    padding: 23px;
+}
+
+.stay-content h3 {
+    font-family: 'Playfair Display',serif;
+    color: #123b32;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.stay-content p {
+    color: #65736b;
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.stay-tag {
     display: inline-block;
-    background: #c69b45;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 6px;
-    text-decoration: none;
+    background: #f8edda;
+    color: #76551d;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
 }
 
-.button:hover {
-    background: #a77d30;
+.stay-btn {
+    display: inline-block;
+    background: #123b32;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
 }
+
+.stay-btn:hover {
+    background: #e9bd68;
+    color: #123b32;
+}
+
+.stay-note {
+    text-align: center;
+    max-width: 800px;
+    margin: 30px auto 0;
+    color: #68766e;
+    font-size: 13px;
+}
+
+/* ITINERARY */
+
+.itinerary {
+    max-width: 850px;
+    margin: auto;
+}
+
+.day {
+    background: white;
+    padding: 23px;
+    margin-bottom: 18px;
+    border-left: 5px solid #e9bd68;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+}
+
+.day h3 {
+    color: #123b32;
+    margin-bottom: 8px;
+}
+
+/* INFORMATION */
+
+.info-card {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.info-card h3 {
+    color: #123b32;
+    font-family: 'Playfair Display',serif;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: #65736b;
+    font-size: 14px;
+}
+
+/* TEXT INFORMATION */
+
+.text-box {
+    max-width: 950px;
+    margin: auto;
+}
+
+.text-box h3 {
+    color: #123b32;
+    font-family: 'Playfair Display',serif;
+    font-size: 22px;
+    margin: 22px 0 8px;
+}
+
+.text-box p,
+.text-box li {
+    color: #59685f;
+    font-size: 14px;
+}
+
+.text-box ul {
+    padding-left: 22px;
+    margin: 10px 0;
+}
+
+/* CTA */
+
+.cta {
+    text-align: center;
+    background: #e9bd68;
+}
+
+.cta h2 {
+    font-family: 'Playfair Display',serif;
+    color: #123b32;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    margin-bottom: 22px;
+}
+
+.cta .btn {
+    background: #123b32;
+    color: white;
+}
+
+/* FOOTER */
 
 footer {
-    background: #173f35;
+    background: #123b32;
     color: white;
     text-align: center;
-    padding: 25px;
-    margin-top: 30px;
+    padding: 25px 15px;
+    font-size: 13px;
 }
 
-@media(max-width: 768px) {
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
     .hero {
-        min-height: 300px;
+        min-height: 430px;
     }
 
     .hero h1 {
-        font-size: 32px;
+        font-size: 40px;
     }
 
-    nav a {
-        display: inline-block;
-        margin: 7px;
+    section {
+        padding: 45px 6%;
     }
 
-    .info {
-        padding: 22px;
-    }
-
-    .section-title {
-        font-size: 24px;
+    .section-title h2 {
+        font-size: 29px;
     }
 }
 </style>
@@ -176,602 +454,808 @@ footer {
 <body>
 
 <header>
-    <h2>Explore Sri Lanka</h2>
-    <p>Discover the Beauty of the Island</p>
+
+    <a href="index.html" class="logo">Explore Sri Lanka</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="sigiriya.html">Sigiriya</a>
+        <a href="ella.html">Ella</a>
+        <a href="nuwara-eliya.html">Nuwara Eliya</a>
+        <a href="kandy.html">Kandy</a>
+        <a href="mirissa.html">Mirissa</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="index.html#places">Destinations</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#contact">Contact</a>
-</nav>
+<!-- HERO -->
 
 <section class="hero">
-    <div>
+
+    <div class="hero-content">
+
         <h1>Discover Ella</h1>
+
         <p>Experience the Beauty of Sri Lanka's Hill Country</p>
+
+        <p>
+        Explore misty mountains, beautiful tea plantations,
+        waterfalls and unforgettable railway journeys.
+        </p>
+
+        <a href="#attractions" class="btn">Explore Ella</a>
+
     </div>
+
 </section>
 
-<main class="container">
+<!-- INTRODUCTION -->
 
-<section class="info">
-    <h2 class="section-title">Discover Ella, Sri Lanka</h2>
+<section>
 
-    <p>
-        Ella is a beautiful mountain town located in the
+    <div class="section-title">
+        <h2>Discover Ella, Sri Lanka</h2>
+        <p>A beautiful destination in the hill country</p>
+    </div>
+
+    <div class="intro">
+
+        <p>
+        Ella is a charming mountain town located in the
         Badulla District of Sri Lanka's Uva Province.
         Surrounded by misty mountains, lush tea plantations,
-        waterfalls and breathtaking landscapes, Ella is one
-        of the island's most popular travel destinations.
-    </p>
+        waterfalls and breathtaking landscapes, Ella is
+        one of the island's most popular travel destinations.
+        </p>
 
-    <p>
+        <br>
+
+        <p>
         Visitors can explore famous attractions such as
         Nine Arch Bridge, Ella Rock, Little Adam's Peak
         and Ravana Falls. The town is also well known for
-        its scenic railway journey, friendly local culture
-        and relaxing atmosphere.
-    </p>
+        its scenic railway journey and relaxing atmosphere.
+        </p>
 
-    <p>
-        Whether you are looking for adventure, nature,
-        photography or a peaceful holiday, Ella offers
-        unforgettable experiences for every traveller.
-    </p>
+        <br>
+
+        <p>
+        Whether you enjoy nature, photography, sightseeing
+        or outdoor adventures, Ella offers memorable
+        experiences for every traveller.
+        </p>
+
+    </div>
+
 </section>
 
-<section>
-    <h2 class="section-title">Top Attractions in Ella</h2>
+<!-- HISTORY -->
 
-    <div class="gallery">
+<section class="history">
+
+    <div class="history-content">
+
+        <div class="section-title">
+            <h2>The Beauty of Ella</h2>
+            <p>Nature, culture and unforgettable landscapes</p>
+        </div>
+
+        <p>
+        Ella is surrounded by the beautiful landscapes
+        of Sri Lanka's central highlands. Its tea plantations,
+        mountain viewpoints, forests and waterfalls create
+        a peaceful environment for visitors.
+        </p>
+
+        <br>
+
+        <p>
+        The region is also connected to Sri Lanka's
+        historic railway network. The famous Nine Arch Bridge
+        and Demodara Railway Loop are among the remarkable
+        sights that make this destination special.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ATTRACTIONS -->
+
+<section id="attractions">
+
+    <div class="section-title">
+        <h2>Top Attractions in Ella</h2>
+        <p>Discover the most beautiful places in the hill country.</p>
+    </div>
+
+    <div class="cards">
 
         <div class="card">
+
             <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nine_Arch_Bridge_Ella.jpg"
-     alt="Nine Arch Bridge Ella Sri Lanka">
-  <p>               
-<p>
-    Photo: Unsplash
-</p>
+                 alt="Nine Arch Bridge in Ella, Sri Lanka"
+                 loading="lazy">
 
-            <h3>Nine Arch Bridge</h3>
+            <div class="card-content">
 
-            <p>
-                Nine Arch Bridge is one of Sri Lanka's most
-                iconic railway landmarks. Surrounded by
-                lush green hills and tea plantations, this
-                beautiful stone bridge attracts visitors
-                from around the world.
-            </p>
+                <h3>Nine Arch Bridge</h3>
 
-            <p><strong>Highlights:</strong> Railway photography,
-            scenic views and architectural beauty.</p>
+                <p>
+                Nine Arch Bridge is one of Sri Lanka's
+                most iconic railway landmarks. Surrounded
+                by lush green hills and tea plantations,
+                this beautiful stone bridge attracts
+                visitors from around the world.
+                </p>
 
-            <p><strong>Travel Tip:</strong> Check train schedules
-            before visiting and observe trains from a safe
-            viewing location.</p>
-        <div class="card">
+                <p><strong>Highlights:</strong> Railway photography,
+                scenic views and architecture.</p>
 
-    <img src="https://images.unsplash.com/photo-1760532511219-c8b7566f90af?q=80&w=1200&auto=format&fit=crop"
-         alt="Beautiful tea plantations and misty green mountains in Ella">
+            </div>
 
-    <p>Photo: Unsplash</p>
-
-    <h3>Ella Rock</h3>
-
-    <p>
-        Ella Rock is a popular hiking destination
-        offering breathtaking views of mountains,
-        valleys and forests. It is an excellent
-        place for visitors who enjoy outdoor
-        adventures and natural scenery.
-    </p>
-
-    <p><strong>Highlights:</strong> Hiking, panoramic
-    views and nature photography.</p>
-
-    <p><strong>Travel Tip:</strong> Wear comfortable
-    walking shoes and consider a local guide if
-    you are unfamiliar with the trail.</p>
-
-</div>
-
-        <div class="card">
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Little_adams_peak%2C_Ella_Sri_Lanka.jpg"
-     alt="Little Adam's Peak Ella Sri Lanka">  <p>
-Photo: Gayan Perera /
-<a href="https://commons.wikimedia.org/wiki/File:Little_adams_peak,_Ella_Sri_Lanka.jpg">
-Wikimedia Commons</a> |
-<a href="https://creativecommons.org/licenses/by-sa/4.0/">
-CC BY-SA 4.0</a>
-</p>
-                
-
-            <h3>Little Adam's Peak</h3>
-
-            <p>
-                Little Adam's Peak is a popular mountain
-                viewpoint in Ella. Visitors can enjoy
-                spectacular views of the surrounding
-                mountains, green valleys and tea plantations.
-            </p>
-
-            <p><strong>Highlights:</strong> Mountain scenery,
-            sunrise views and photography.</p>
-
-            <p><strong>Travel Tip:</strong> Start early in
-            the morning for cooler weather and beautiful
-            views.</p>
         </div>
 
         <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1683604393958-df0bef54870a?auto=format&fit=crop&w=900&q=80"
+                 alt="Green mountain landscape in Ella"
+                 loading="lazy">
+
+            <div class="card-content">
+
+                <h3>Ella Rock</h3>
+
+                <p>
+                Ella Rock is a popular hiking destination
+                offering beautiful views of mountains,
+                valleys and forests. It is a favourite
+                place for visitors who enjoy nature.
+                </p>
+
+                <p><strong>Highlights:</strong> Hiking,
+                panoramic views and nature photography.</p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Little_adams_peak%2C_Ella_Sri_Lanka.jpg"
+                 alt="Little Adam's Peak in Ella"
+                 loading="lazy">
+
+            <div class="card-content">
+
+                <h3>Little Adam's Peak</h3>
+
+                <p>
+                Little Adam's Peak is a popular mountain
+                viewpoint. Visitors can enjoy spectacular
+                views of surrounding mountains, green valleys
+                and tea plantations.
+                </p>
+
+                <p><strong>Highlights:</strong> Mountain scenery,
+                sunrise views and photography.</p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
             <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ravana_falls.jpg"
-     alt="Ravana Falls Ella Sri Lanka"> <p>
-Photo: Pamuditha2000 /
-<a href="https://commons.wikimedia.org/wiki/File:Ravana_falls.jpg">
-Wikimedia Commons</a> |
-<a href="https://creativecommons.org/licenses/by-sa/4.0/">
-CC BY-SA 4.0</a>
-</p>
-                
+                 alt="Ravana Falls near Ella"
+                 loading="lazy">
 
-            <h3>Ravana Falls</h3>
+            <div class="card-content">
 
-            <p>
+                <h3>Ravana Falls</h3>
+
+                <p>
                 Ravana Falls is a beautiful waterfall
                 located near Ella along the Ella-Wellawaya
-                road. Surrounded by green landscapes,
-                it is a popular stop for nature lovers
+                road. It is a popular stop for nature lovers
                 and photography enthusiasts.
-            </p>
+                </p>
 
-            <p><strong>Highlights:</strong> Waterfall views,
-            natural scenery and photography.</p>
+                <p><strong>Highlights:</strong> Waterfall views,
+                natural scenery and photography.</p>
 
-            <p><strong>Travel Tip:</strong> Be careful around
-            wet surfaces and follow local safety signs.
-            Avoid entering unsafe water areas.</p>
+            </div>
+
         </div>
 
     </div>
+
 </section>
 
-<section class="info">
-    <h2 class="section-title">Hidden Gems Around Ella</h2>
+<!-- NEARBY ATTRACTIONS -->
 
-    <div class="gallery">
+<section class="highlight">
+
+    <div class="section-title">
+        <h2>Hidden Gems Around Ella</h2>
+        <p>Discover more beautiful places nearby.</p>
+    </div>
+
+    <div class="cards">
 
         <div class="card">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/SL_Ella_asv2020-01_img27_Dhowa_Temple.jpg"
-     alt="Dhowa Rock Temple Ella Sri Lanka">
 
-<p>
-Photo: A.Savin, Wikipedia /
-<a href="https://commons.wikimedia.org/wiki/File:SL_Ella_asv2020-01_img27_Dhowa_Temple.jpg">
-Wikimedia Commons</a> |
-<a href="https://artlibre.org/licence/lal/en">
-Free Art License</a>
-</p>
-            <h3>Dhowa Rock Temple</h3>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/SL_Ella_asv2020-01_img27_Dhowa_Temple.jpg"
+                 alt="Dhowa Rock Temple"
+                 loading="lazy">
 
-            <p>
+            <div class="card-content">
+
+                <h3>Dhowa Rock Temple</h3>
+
+                <p>
                 Dhowa Rock Temple is a historic Buddhist
                 temple known for its ancient rock carvings
                 and peaceful surroundings.
-            </p>
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-          <img src="https://images.pexels.com/photos/10572438/pexels-photo-10572438.jpeg"
-     alt="Aerial view of railway bridge surrounded by green hills in Sri Lanka">
 
-<p>
-    Photo: Minidu Kawshika /
-    <a href="https://www.pexels.com/photo/birds-eye-view-of-nine-arch-bridge-demodara-10572438/">
-        Pexels
-    </a>
-</p>
-            <h3>Demodara Railway Loop</h3>
+            <img src="https://images.pexels.com/photos/10572438/pexels-photo-10572438.jpeg"
+                 alt="Nine Arch Bridge and green hills"
+                 loading="lazy">
 
-            <p>
+            <div class="card-content">
+
+                <h3>Demodara Railway Loop</h3>
+
+                <p>
                 Discover a remarkable railway engineering
                 feature where the railway line passes
                 through a tunnel beneath the station.
-            </p>
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            
-             <img src="https://cdn.lakpura.com/v/1600/c/5/f/4/8/kithal-ella-city-5f48164eb0b5fcaef21501cbed76fd35.jpg"
-     alt="Kithal Ella waterfall surrounded by lush greenery">
 
-<p>
-    Photo: Lakpura
-</p>
+            <img src="https://cdn.lakpura.com/v/1600/c/5/f/4/8/kithal-ella-city-5f48164eb0b5fcaef21501cbed76fd35.jpg"
+                 alt="Kithal Ella waterfall"
+                 loading="lazy">
 
-            <h3>Kithal Ella</h3>
+            <div class="card-content">
 
-            <p>
-                Explore the natural beauty of the Kithal
-                Ella area and enjoy the peaceful
-                surroundings.
-            </p>
+                <h3>Kithal Ella</h3>
+
+                <p>
+                Explore the natural beauty of Kithal Ella
+                and enjoy the peaceful surroundings
+                of this beautiful waterfall area.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1760532511219-c8b7566f90af?q=80&w=1200&auto=format&fit=crop"
-     alt="Beautiful green mountain scenery">
 
-<p>
-    Photo: Unsplash
-</p>
+            <img src="https://images.unsplash.com/photo-1683604393958-df0bef54870a?auto=format&fit=crop&w=900&q=80"
+                 alt="Tea plantations and mountain scenery"
+                 loading="lazy">
 
-            <h3>Lipton's Seat</h3>
+            <div class="card-content">
 
-            <p>
+                <h3>Lipton's Seat</h3>
+
+                <p>
                 Enjoy spectacular views of tea plantations
                 and surrounding mountain landscapes from
                 this famous viewpoint near Haputale.
-            </p>
+                </p>
+
+            </div>
+
         </div>
 
     </div>
-</section>
-
-<s<section class="info">
-    <h2 class="section-title">Things to Do in Ella</h2> <img src="https://images.unsplash.com/photo-1760532511219-c8b7566f90af?q=80&w=1200&auto=format&fit=crop"
-     alt="Green tea plantations and misty hills in Ella"
-     style="width:100%; height:300px; object-fit:cover; border-radius:12px; margin:15px 0;">
-
-    <p>
-        Ella offers unforgettable experiences for nature lovers,
-        adventure seekers and travellers looking to discover
-        the beauty of Sri Lanka's hill country.
-    </p>
-
-    <ul>
-        <li><strong>Explore Mountain Viewpoints:</strong>
-        Enjoy breathtaking views from Ella Rock and Little Adam's Peak.</li>
-
-        <li><strong>Discover Tea Plantations:</strong>
-        Walk through beautiful green tea estates and learn about
-        Sri Lanka's tea culture.</li>
-
-        <li><strong>Visit Waterfalls:</strong>
-        Experience the natural beauty of Ravana Falls and
-        other scenic waterfalls.</li>
-
-        <li><strong>Enjoy the Famous Train Journey:</strong>
-        Experience one of Sri Lanka's most beautiful railway journeys.</li>
-
-        <li><strong>Capture Nature Photography:</strong>
-        Photograph misty mountains, green valleys and peaceful landscapes.</li>
-
-        <li><strong>Discover Local Food and Culture:</strong>
-        Enjoy traditional Sri Lankan dishes and experience
-        the friendly local atmosphere.
-        </li>
-    </ul>
-</section>
-
-<section class="info">     <h2 class="section-title">How to Reach Ella </h2>
-
-<img src="https://images.pexels.com/photos/10572438/pexels-photo-10572438.jpeg"
-     alt="Nine Arch Bridge near Ella, Sri Lanka"
-     style="width:100%; height:300px; object-fit:cover; border-radius:12px; margin:15px 0;">
-
-<p>Photo: Pexels</p>
-<p>
-    Ella is a beautiful hill-country destination in Sri Lanka.
-    Visitors can reach Ella by train, bus or private vehicle,
-    enjoying scenic views along the way.
-</p>
-
-<h3>From Colombo</h3>
-<p>
-    Travellers can reach Ella by train or road through
-    Sri Lanka's central highlands. The railway journey
-    offers beautiful mountain scenery.
-</p>
-
-<h3>From Kandy</h3>
-<p>
-    The train journey from Kandy to Ella is one of
-    Sri Lanka's most popular scenic travel experiences,
-    passing through tea plantations, mountains and valleys.
-</p>
-
-<h3>By Bus</h3>
-<p>
-    Public buses connect Ella with nearby towns such as
-    Bandarawela and Badulla. Travellers can use these
-    connections to reach Ella.
-</p>
-
-<h3>By Private Vehicle</h3>
-<p>
-    Visitors can travel to Ella by car or taxi.
-    The roads pass through beautiful hill-country landscapes.
-</p>
-
-<h3>Travel Tip</h3>
-<p>
-    Check the latest train and bus schedules before travelling.
-    During busy holiday periods, booking train tickets in advance
-    is recommended.
-</p>
-
 
 </section>
 
+<!-- THINGS TO DO -->
+
+<section>
+
+    <div class="section-title">
+        <h2>Things to Do in Ella</h2>
+        <p>Enjoy unforgettable experiences in the hill country.</p>
+    </div>
+
+    <div class="intro">
+
+        <p>
+        Ella offers wonderful experiences for nature lovers,
+        photography enthusiasts and travellers looking
+        to discover the beauty of Sri Lanka.
+        </p>
+
+    </div>
+
+    <div class="cards" style="margin-top:30px;">
+
+        <div class="info-card">
+            <h3>Mountain Viewpoints</h3>
+            <p>Enjoy breathtaking scenery from Ella Rock and Little Adam's Peak.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Tea Plantations</h3>
+            <p>Explore beautiful green tea estates and discover Sri Lanka's tea culture.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Waterfalls</h3>
+            <p>Experience the natural beauty of Ravana Falls and nearby waterfalls.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Scenic Train Journey</h3>
+            <p>Enjoy one of Sri Lanka's most beautiful railway journeys.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Nature Photography</h3>
+            <p>Capture misty mountains, green valleys and peaceful landscapes.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Local Culture</h3>
+            <p>Discover traditional food, local communities and the friendly atmosphere.</p>
+        </div>
+
+    </div>
+
 </section>
 
-<section class="info">
-    <h2 class="section-title">Best Time to Visit Ella</h2>
+<!-- ACCOMMODATION -->
 
-    <p>
-        Ella is a beautiful hill-country destination that can
-        be explored throughout the year. However, weather
-        conditions can influence hiking, sightseeing and
-        outdoor experiences.
+<section class="accommodation" id="accommodation">
+
+    <div class="section-title">
+        <h2>Where to Stay in Ella</h2>
+        <p>Find a comfortable place for your holiday.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="stay-card">
+
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80"
+                 alt="Hotel and resort swimming pool"
+                 loading="lazy">
+
+            <div class="stay-content">
+
+                <span class="stay-tag">Comfort & Relaxation</span>
+
+                <h3>Hotels & Resorts</h3>
+
+                <p>
+                Discover comfortable hotels and resorts
+                with beautiful views of the surrounding
+                mountains and green landscapes.
+                </p>
+
+                <a href="index.html#contact" class="stay-btn">Send an Inquiry</a>
+
+            </div>
+
+        </div>
+
+        <div class="stay-card">
+
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80"
+                 alt="Private villa accommodation"
+                 loading="lazy">
+
+            <div class="stay-content">
+
+                <span class="stay-tag">Private Accommodation</span>
+
+                <h3>Villas & Boutique Stays</h3>
+
+                <p>
+                Explore private villas and boutique-style
+                accommodation for a peaceful holiday
+                surrounded by nature.
+                </p>
+
+                <a href="index.html#contact" class="stay-btn">Send an Inquiry</a>
+
+            </div>
+
+        </div>
+
+        <div class="stay-card">
+
+            <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=900&q=80"
+                 alt="Guest house accommodation"
+                 loading="lazy">
+
+            <div class="stay-content">
+
+                <span class="stay-tag">Budget Friendly</span>
+
+                <h3>Guest Houses</h3>
+
+                <p>
+                Discover welcoming guest houses and
+                affordable accommodation options
+                for travellers visiting Ella.
+                </p>
+
+                <a href="index.html#contact" class="stay-btn">Send an Inquiry</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="stay-note">
+    Accommodation categories are provided as a guide.
+    Availability, facilities and prices should be confirmed directly with each property.
     </p>
 
-    <h3>January to March – A Good Time for Exploring</h3>
-    <p>
-        These months are generally favourable for sightseeing,
-        hiking and enjoying clear mountain views. Visitors can
-        explore Ella Rock, Little Adam's Peak and nearby attractions.
-    </p>
-
-    <h3>April – Festive Holiday Season</h3>
-    <p>
-        April is a busy holiday period in Sri Lanka. The hills
-        are green and beautiful, and visitors can enjoy the
-        festive atmosphere. Occasional showers are possible.
-    </p>
-
-    <h3>May to September – Green Hill Country</h3>
-    <p>
-        Weather conditions can vary, with rain and cloudy
-        periods affecting some outdoor activities. Visitors
-        can still enjoy tea plantations, waterfalls and
-        misty mountain scenery.
-    </p>
-
-    <h3>October to December – Rainy Season</h3>
-    <p>
-        Rainfall can be higher during these months. The
-        surrounding hills and tea plantations become
-        especially lush and green. Check weather conditions
-        before planning outdoor activities.
-    </p>
-
-    <h3>Travel Tips</h3>
-    <ul>
-        <li>Check the weather forecast before travelling.</li>
-        <li>Carry a light rain jacket or umbrella.</li>
-        <li>Wear comfortable shoes for hiking.</li>
-        <li>Allow extra travel time during rainy weather.</li>
-    </ul>
 </section>
 
-<section class="info">
-    <h2 class="section-title">Suggested Itineraries in Ella</h2>
+<!-- HOW TO REACH -->
 
-    <p>
-        Plan your visit to Ella with these suggested travel
-        itineraries. Whether you have one, two or three days,
-        you can explore the beautiful attractions of this
-        mountain destination.
-    </p>
+<section>
 
-    <h3>1-Day Ella Tour</h3>
-    <ul>
-        <li>Visit the famous Nine Arch Bridge.</li>
-        <li>Explore Little Adam's Peak.</li>
-        <li>Enjoy the scenery at Ravana Falls.</li>
-        <li>Experience the local food and atmosphere in Ella town.</li>
-    </ul>
+    <div class="section-title">
+        <h2>How to Reach Ella</h2>
+        <p>Plan your journey to Sri Lanka's beautiful hill country.</p>
+    </div>
 
-    <h3>2-Day Ella Tour</h3>
-    <ul>
-        <li><strong>Day 1:</strong> Visit Nine Arch Bridge,
-            Little Adam's Peak and Ella town.</li>
-        <li><strong>Day 2:</strong> Explore Ella Rock,
-            Ravana Falls and nearby natural attractions.</li>
-    </ul>
+    <div class="cards">
 
-    <h3>3-Day Ella Tour</h3>
-    <ul>
-        <li><strong>Day 1:</strong> Explore Nine Arch Bridge
-            and Little Adam's Peak.</li>
-        <li><strong>Day 2:</strong> Discover Ella Rock,
-            Ravana Falls and Dhowa Rock Temple.</li>
-        <li><strong>Day 3:</strong> Visit Demodara Railway Loop
-            and enjoy the surrounding tea plantations.</li>
-    </ul>
+        <div class="info-card">
+            <h3>From Colombo</h3>
+            <p>Travellers can reach Ella by train or road through Sri Lanka's central highlands.</p>
+        </div>
 
-    <p>
-        <strong>Travel Tip:</strong> Start outdoor activities
-        early in the morning. Allow extra time for travel,
-        changing weather and rest.
-    </p>
+        <div class="info-card">
+            <h3>From Kandy</h3>
+            <p>The railway journey from Kandy towards Ella offers beautiful mountain and tea plantation scenery.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>By Bus</h3>
+            <p>Public buses connect Ella with nearby towns such as Bandarawela and Badulla.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>By Private Vehicle</h3>
+            <p>Visitors can travel by car or taxi and enjoy the scenic hill-country roads.</p>
+        </div>
+
+    </div>
+
 </section>
 
-<section class="info">
-    <h2 class="section-title">Food & Restaurants in Ella</h2>
+<!-- ITINERARY -->
 
-    <p>
-        Ella offers a variety of dining experiences for
-        travellers. Visitors can enjoy traditional Sri Lankan
-        meals, international cuisine and freshly prepared
-        local dishes.
-    </p>
+<section class="history">
 
-    <h3>Traditional Sri Lankan Food</h3>
-    <p>
+    <div class="section-title">
+        <h2>Suggested Ella Itineraries</h2>
+        <p>Plan a memorable journey according to your available time.</p>
+    </div>
+
+    <div class="itinerary">
+
+        <div class="day">
+
+            <h3>1-Day Ella Tour</h3>
+
+            <p>
+            • Visit the famous Nine Arch Bridge.<br>
+            • Explore Little Adam's Peak.<br>
+            • Enjoy the scenery at Ravana Falls.<br>
+            • Experience local food and the atmosphere in Ella town.
+            </p>
+
+        </div>
+
+        <div class="day">
+
+            <h3>2-Day Ella Tour</h3>
+
+            <p>
+            <strong>Day 01:</strong> Visit Nine Arch Bridge,
+            Little Adam's Peak and Ella town.<br><br>
+
+            <strong>Day 02:</strong> Explore Ella Rock,
+            Ravana Falls and nearby natural attractions.
+            </p>
+
+        </div>
+
+        <div class="day">
+
+            <h3>3-Day Ella Tour</h3>
+
+            <p>
+            <strong>Day 01:</strong> Explore Nine Arch Bridge
+            and Little Adam's Peak.<br><br>
+
+            <strong>Day 02:</strong> Discover Ella Rock,
+            Ravana Falls and Dhowa Rock Temple.<br><br>
+
+            <strong>Day 03:</strong> Visit Demodara Railway Loop
+            and enjoy the surrounding tea plantations.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOD -->
+
+<section>
+
+    <div class="section-title">
+        <h2>Food & Restaurants in Ella</h2>
+        <p>Discover local flavours and dining experiences.</p>
+    </div>
+
+    <div class="text-box">
+
+        <h3>Traditional Sri Lankan Food</h3>
+
+        <p>
         Try rice and curry, hoppers, string hoppers,
         kottu roti and other authentic Sri Lankan dishes.
         Many local restaurants offer freshly prepared meals.
-    </p>
+        </p>
 
-    <h3>International Cuisine</h3>
-    <p>
+        <h3>International Cuisine</h3>
+
+        <p>
         Visitors can also find restaurants serving Western,
         Italian and other international food options.
-    </p>
+        </p>
 
-    <h3>Local Cafes & Fresh Drinks</h3>
-    <p>
-        Explore the cafes around Ella town and enjoy
+        <h3>Local Cafes & Fresh Drinks</h3>
+
+        <p>
+        Explore cafes around Ella town and enjoy
         freshly brewed Sri Lankan tea, coffee, fruit juices
         and light snacks.
-    </p>
+        </p>
 
-    <h3>Dining Experience</h3>
-    <p>
-        Many dining places in Ella offer beautiful mountain
-        views and relaxed surroundings, making meals part
+        <h3>Dining Experience</h3>
+
+        <p>
+        Many dining places offer beautiful mountain views
+        and relaxed surroundings, making meals part
         of the travel experience.
-    </p>
+        </p>
 
-    <p>
-        <strong>Travel Tip:</strong> Ask about ingredients
-        and prices before ordering. Choose clean and
-        well-maintained dining places.
-    </p>
+    </div>
+
 </section>
 
-<section class="info">
-    <h2 class="section-title">Travel Costs in Ella</h2>
+<!-- BEST TIME -->
 
-    <p>
-        Ella offers travel experiences for different budgets.
-        Visitors can plan their expenses according to their
-        travel style, accommodation preferences and activities.
-    </p>
+<section class="history">
 
-    <h3>Transportation</h3>
-    <p>
-        Travellers can reach Ella by train, bus, taxi or private
-        vehicle. Local transportation costs depend on the
-        distance and type of transport selected.
-    </p>
+    <div class="section-title">
+        <h2>Best Time to Visit Ella</h2>
+        <p>Plan your journey around the weather and activities.</p>
+    </div>
 
-    <h3>Food & Dining</h3>
-    <p>
-        Food expenses vary depending on whether you choose
-        local restaurants, cafes or international dining places.
-        Traditional Sri Lankan meals can be a budget-friendly option.
-    </p>
+    <div class="text-box">
 
-    <h3>Activities & Attractions</h3>
-    <p>
-        Some attractions can be explored independently,
-        while certain activities may involve transport,
-        guide or entrance fees.
-    </p>
+        <h3>January to March</h3>
 
-    <h3>Shopping & Other Expenses</h3>
-    <p>
-        Keep an additional budget for souvenirs, refreshments,
-        personal expenses and unexpected travel needs.
-    </p>
+        <p>
+        These months can offer favourable conditions
+        for sightseeing, hiking and enjoying mountain views.
+        </p>
 
-    <h3>Budget Travel Tips</h3>
-    <ul>
-        <li>Compare transportation options before travelling.</li>
-        <li>Choose local restaurants for affordable meals.</li>
-        <li>Check entrance fees before visiting attractions.</li>
-        <li>Keep some extra money for unexpected expenses.</li>
-        <li>Plan your daily activities in advance.</li>
-    </ul>
+        <h3>April – Festive Holiday Season</h3>
 
-    <p>
-        <strong>Important:</strong> Travel costs may change
-        depending on the season, service provider and visitor
-        preferences. Confirm current prices before travelling.
-    </p>
+        <p>
+        April is a busy holiday period in Sri Lanka.
+        The hills are green and beautiful, although
+        occasional showers are possible.
+        </p>
+
+        <h3>May to September</h3>
+
+        <p>
+        Weather conditions can vary, with rain and cloudy
+        periods affecting some outdoor activities.
+        Visitors can still enjoy tea plantations and
+        misty mountain scenery.
+        </p>
+
+        <h3>October to December</h3>
+
+        <p>
+        Rainfall can be higher during these months.
+        Check weather conditions before planning
+        outdoor activities.
+        </p>
+
+        <h3>Travel Tips</h3>
+
+        <ul>
+            <li>Check the weather forecast before travelling.</li>
+            <li>Carry a light rain jacket or umbrella.</li>
+            <li>Wear comfortable shoes for walking.</li>
+            <li>Allow extra travel time during rainy weather.</li>
+        </ul>
+
+    </div>
+
 </section>
 
-<section class="info">
-    <h2 class="section-title">Safety & Responsible Travel in Ella</h2>
+<!-- TRAVEL COSTS -->
 
-    <p>
-        Enjoy Ella responsibly by protecting the natural
-        environment, respecting local communities and
-        following basic travel safety guidelines.
+<section>
+
+    <div class="section-title">
+        <h2>Travel Costs in Ella</h2>
+        <p>Plan your travel budget before your visit.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="info-card">
+            <h3>Transportation</h3>
+            <p>Travel costs depend on whether you choose trains, buses, taxis or private vehicles.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Food & Dining</h3>
+            <p>Expenses vary depending on local restaurants, cafes and dining preferences.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Activities</h3>
+            <p>Some attractions can be explored independently, while other activities may involve additional costs.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Other Expenses</h3>
+            <p>Keep an additional budget for souvenirs, refreshments and unexpected travel needs.</p>
+        </div>
+
+    </div>
+
+    <p class="stay-note">
+    Travel costs may change depending on the season and service provider.
+    Confirm current prices before travelling.
     </p>
 
-    <h3>Personal Safety</h3>
-    <ul>
-        <li>Stay on recognised walking paths and trails.</li>
-        <li>Wear comfortable shoes when exploring nature.</li>
-        <li>Check weather conditions before outdoor activities.</li>
-        <li>Avoid visiting unfamiliar places alone.</li>
-        <li>Keep emergency contact details with you.</li>
-    </ul>
+</section>
 
-    <h3>Responsible Hiking</h3>
-    <ul>
-        <li>Follow marked hiking routes.</li>
-        <li>Respect warning signs and restricted areas.</li>
-        <li>Carry enough drinking water.</li>
-        <li>Consider using a qualified local guide when needed.</li>
-    </ul>
+<!-- SAFETY -->
 
-    <h3>Protect the Environment</h3>
-    <ul>
-        <li>Never leave rubbish in natural areas.</li>
-        <li>Avoid disturbing wildlife and plants.</li>
-        <li>Use reusable water bottles where possible.</li>
-        <li>Help keep waterfalls, forests and viewpoints clean.</li>
-    </ul>
+<section class="history">
 
-    <h3>Respect Local Culture</h3>
-    <ul>
-        <li>Respect local customs and traditions.</li>
-        <li>Dress appropriately when visiting religious places.</li>
-        <li>Ask permission before photographing local people.</li>
-        <li>Support local businesses and communities.</li>
-    </ul>
+    <div class="section-title">
+        <h2>Safety & Responsible Travel</h2>
+        <p>Enjoy Ella while protecting its natural beauty.</p>
+    </div>
+
+    <div class="text-box">
+
+        <h3>Personal Safety</h3>
+
+        <ul>
+            <li>Stay on recognised walking paths and trails.</li>
+            <li>Wear comfortable shoes when exploring nature.</li>
+            <li>Check weather conditions before outdoor activities.</li>
+            <li>Follow warning signs and local instructions.</li>
+        </ul>
+
+        <h3>Responsible Hiking</h3>
+
+        <ul>
+            <li>Follow marked hiking routes.</li>
+            <li>Respect restricted areas.</li>
+            <li>Carry sufficient drinking water.</li>
+            <li>Consider a qualified local guide when needed.</li>
+        </ul>
+
+        <h3>Protect the Environment</h3>
+
+        <ul>
+            <li>Never leave rubbish in natural areas.</li>
+            <li>Avoid disturbing wildlife and plants.</li>
+            <li>Keep waterfalls, forests and viewpoints clean.</li>
+        </ul>
+
+        <h3>Respect Local Culture</h3>
+
+        <ul>
+            <li>Respect local customs and traditions.</li>
+            <li>Dress appropriately when visiting religious places.</li>
+            <li>Ask permission before photographing local people.</li>
+            <li>Support local businesses and communities.</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- VISITOR INFORMATION -->
+
+<section>
+
+    <div class="section-title">
+        <h2>Useful Visitor Information</h2>
+        <p>Helpful reminders before exploring Ella.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="info-card">
+            <h3>Weather</h3>
+            <p>Check the local weather forecast before hiking or visiting waterfalls.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>What to Bring</h3>
+            <p>Carry drinking water, comfortable shoes, sun protection and a rain jacket.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Transport</h3>
+            <p>Check the latest train and bus schedules before travelling.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Photography</h3>
+            <p>Enjoy the scenery while following local safety instructions at viewpoints and railway areas.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>Ready to Explore Ella?</h2>
 
     <p>
-        <strong>Travel Responsibly:</strong>
-        Help preserve Ella's natural beauty for future generations.
-    </p>
-</section>
-
-<section class="info">
-    <h2 class="section-title">Travel Tips</h2>
-
-    <ul>
-        <li>Carry comfortable walking shoes.</li>
-        <li>Check the weather before travelling.</li>
-        <li>Carry drinking water.</li>
-        <li>Respect nature and keep the environment clean.</li>
-        <li>Plan your visits in advance.</li>
-    </ul>
-</section>
-
-<section class="info">
-    <h2 class="section-title">Discover More of Sri Lanka</h2>
-
-    <p>
-        Continue exploring the beautiful island with
-        Explore Sri Lanka.
+    Discover the beauty of Sri Lanka's hill country
+    and plan your next memorable journey.
     </p>
 
-    <center>
-        <a href="index.html" class="button">Back to Home</a>
-    </center>
-</section>
+    <a href="index.html#contact" class="btn">Plan Your Journey</a>
 
-</main>
+</section>
 
 <footer>
-    <p>© 2026 Explore Sri Lanka | Discover. Explore. Experience.</p>
+
+    <p>© 2026 Explore Sri Lanka | Discover Paradise</p>
+    <p>Discover the beauty of Sri Lanka with us.</p>
+
 </footer>
 
 </body>
