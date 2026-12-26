@@ -1,7 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://peshalawanigasuriya6-source.github.io/travel-website/</loc></url>
-<url><loc>https://peshalawanigasuriya6-source.github.io/travel-website/sigiriya.html</loc></url>
-<url><loc>https://peshalawanigasuriya6-source.github.io/travel-website/ella.html</loc></url>
-<url><loc>https://peshalawanigasuriya6-source.github.io/travel-website/nuwara-eliya.html</loc></url>
+
+  <url>
+    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/</loc>
+  </url>
+
+  <url>
+    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/sigiriya.html</loc>
+  </url>
+
+  <url>
+    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/ella.html</loc>
+  </url>
+
+  <url>
+    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/nuwara-eliya.html</loc>
+  </url>
+
+  <url>
+    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/kandy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://peshalawanigasuriya6-source.github.io/travel-website/mirissa.html</loc>
+  </url>
+
 </urlset>
