@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Kandy | Explore Sri Lanka - Discover Paradise</title>
+<title>Kandy Travel Guide | Explore Sri Lanka</title>
 
-<meta name="description" content="Discover Kandy, Sri Lanka's cultural capital. Explore the Temple of the Tooth, Kandy Lake, botanical gardens and beautiful hill country experiences.">
+<meta name="description" content="Discover Kandy, Sri Lanka's cultural capital. Explore the Temple of the Tooth, Kandy Lake, Peradeniya Botanical Gardens and beautiful hill country attractions.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -26,13 +29,16 @@ html {
 body {
     font-family: 'Poppins', sans-serif;
     background: #f5f8f4;
-    color: #24352e;
-    line-height: 1.7;
+    color: #333;
+    line-height: 1.8;
 }
+
+/* HEADER */
 
 header {
     background: #123b32;
-    padding: 18px 8%;
+    color: white;
+    padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -42,33 +48,30 @@ header {
 .logo {
     color: #e9bd68;
     font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    font-weight: 700;
+    font-size: 26px;
+    font-weight: bold;
     text-decoration: none;
-}
-
-nav {
-    display: flex;
-    gap: 22px;
-    flex-wrap: wrap;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    font-size: 13px;
+    margin-left: 18px;
+    font-size: 14px;
 }
 
 nav a:hover {
     color: #e9bd68;
 }
 
+/* HERO */
+
 .hero {
-    min-height: 540px;
+    min-height: 570px;
     background:
-    linear-gradient(rgba(0,0,0,0.48), rgba(0,0,0,0.48)),
-   url("./Kandy_Lake_and_the_Temple_of_the_Sacred_Tooth_Relic,_Kandy.jpg");
-    
+        linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)),
+        url("./Kandy_Lake_and_the_Temple_of_the_Sacred_Tooth_Relic,_Kandy.jpg");
+
     background-size: cover;
     background-position: center;
     display: flex;
@@ -80,18 +83,18 @@ nav a:hover {
 }
 
 .hero-content {
-    max-width: 800px;
+    max-width: 850px;
 }
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: 58px;
+    font-size: 60px;
     color: #e9bd68;
     margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 17px;
+    font-size: 20px;
     margin-bottom: 25px;
 }
 
@@ -99,11 +102,11 @@ nav a:hover {
     display: inline-block;
     background: #e9bd68;
     color: #123b32;
-    padding: 12px 27px;
+    padding: 12px 28px;
     border-radius: 30px;
     text-decoration: none;
     font-weight: 600;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .btn:hover {
@@ -111,112 +114,207 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
+/* COMMON SECTIONS */
+
 section {
     padding: 65px 8%;
 }
 
 .section-title {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.section-title h2 {
     font-family: 'Playfair Display', serif;
     color: #123b32;
-    font-size: 35px;
-}
-
-.section-title p {
-    color: #68766e;
-    margin-top: 8px;
-}
-
-.intro {
-    max-width: 900px;
-    margin: auto;
+    font-size: 34px;
     text-align: center;
-    font-size: 15px;
+    margin-bottom: 25px;
 }
 
-.cards {
+.section-title::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    background: #e9bd68;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+.section-intro {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+/* INTRO */
+
+.info {
+    background: white;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 45px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.info p {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ATTRACTIONS */
+
+.attractions {
+    background: #f3f5ef;
+}
+
+.attraction-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
-.card {
+.attraction-card {
     background: white;
-    border-radius: 12px;
-    padding: 25px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
-    transition: 0.3s;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,.08);
+    transition: transform .3s;
 }
 
-.card:hover {
-    transform: translateY(-5px);
+.attraction-card:hover {
+    transform: translateY(-6px);
 }
 
-.card h3 {
-    color: #123b32;
+.attraction-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
     font-family: 'Playfair Display', serif;
+    color: #123b32;
     font-size: 22px;
     margin-bottom: 10px;
 }
 
-.card p {
-    font-size: 14px;
-    color: #65736b;
+/* CONTENT BOX */
+
+.content-box {
+    background: white;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.05);
 }
+
+.content-box p {
+    margin-bottom: 12px;
+}
+
+.content-box ul {
+    padding-left: 25px;
+}
+
+.content-box li {
+    margin-bottom: 10px;
+}
+
+/* WHY VISIT */
 
 .highlight {
     background: #123b32;
-    color: white;
 }
 
-.highlight .section-title h2 {
+.highlight .section-title {
     color: #e9bd68;
 }
 
-.highlight .section-title p {
-    color: #e1e9e3;
-}
-
-.highlight .card {
+.highlight .content-box {
     background: #1b4b3e;
     color: white;
-    border: 1px solid rgba(233,189,104,0.25);
 }
 
-.highlight .card h3 {
+.highlight .content-box h3 {
     color: #e9bd68;
 }
 
-.highlight .card p {
-    color: #edf2ee;
+/* ACCOMMODATION */
+
+.stay-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
 }
+
+.stay-card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,.06);
+}
+
+.stay-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #123b32;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+/* ITINERARY */
 
 .itinerary {
-    max-width: 850px;
-    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
 }
 
-.day {
+.day-box {
     background: white;
-    padding: 23px;
-    margin-bottom: 18px;
-    border-left: 5px solid #e9bd68;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.05);
 }
 
-.day h3 {
+.day-box h3 {
     color: #123b32;
-    margin-bottom: 8px;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+    font-size: 23px;
 }
+
+.day-box ul {
+    padding-left: 22px;
+}
+
+/* PHOTO CREDITS */
+
+.photo-credits {
+    background: #eef3ed;
+}
+
+.photo-credits a {
+    color: #17634e;
+    text-decoration: none;
+}
+
+.photo-credits a:hover {
+    text-decoration: underline;
+}
+
+/* CTA */
 
 .cta {
-    text-align: center;
     background: #e9bd68;
+    text-align: center;
 }
 
 .cta h2 {
@@ -235,38 +333,48 @@ section {
     color: white;
 }
 
+/* FOOTER */
+
 footer {
     background: #123b32;
     color: white;
     text-align: center;
-    padding: 25px 15px;
-    font-size: 13px;
+    padding: 28px;
 }
 
-footer a {
+footer span {
     color: #e9bd68;
-    text-decoration: none;
 }
 
-.photo-credit {
-    font-size: 11px;
-    margin-top: 8px;
-    opacity: 0.85;
+/* MOBILE */
+
+@media(max-width: 900px) {
+
+    .attraction-grid,
+    .stay-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }
 
 @media(max-width: 600px) {
+
     header {
-        justify-content: center;
+        flex-direction: column;
         gap: 15px;
     }
 
     nav {
-        justify-content: center;
-        gap: 13px;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
     }
 
     .hero {
-        min-height: 430px;
+        min-height: 420px;
     }
 
     .hero h1 {
@@ -274,24 +382,41 @@ footer a {
     }
 
     .hero p {
-        font-size: 14px;
+        font-size: 16px;
     }
 
     section {
         padding: 45px 6%;
     }
 
-    .section-title h2 {
-        font-size: 29px;
+    .section-title {
+        font-size: 28px;
     }
+
+    .info {
+        padding: 25px;
+    }
+
+    .attraction-grid,
+    .stay-grid,
+    .itinerary {
+        grid-template-columns: 1fr;
+    }
+
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <a href="index.html" class="logo">Explore Sri Lanka</a>
+
+    <a href="index.html" class="logo">
+        Explore Sri Lanka
+    </a>
 
     <nav>
         <a href="index.html">Home</a>
@@ -299,175 +424,591 @@ footer a {
         <a href="ella.html">Ella</a>
         <a href="nuwara-eliya.html">Nuwara Eliya</a>
         <a href="kandy.html">Kandy</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="mirissa.html">Mirissa</a>
     </nav>
+
 </header>
 
+
+<!-- HERO -->
+
 <section class="hero">
+
     <div class="hero-content">
+
         <h1>Kandy</h1>
-        <p>The Cultural Capital of Sri Lanka</p>
-        <p>Discover ancient traditions, sacred temples, beautiful landscapes and unforgettable experiences.</p>
-        <a href="#explore" class="btn">Explore Kandy</a>
+
+        <p>
+            The Cultural Capital of Sri Lanka
+        </p>
+
+        <p>
+            Discover ancient traditions, sacred temples,
+            beautiful landscapes and unforgettable experiences.
+        </p>
+
+        <a href="#attractions" class="btn">
+            Explore Kandy
+        </a>
+
     </div>
+
 </section>
+
+
+<!-- INTRODUCTION -->
 
 <section>
-    <div class="section-title">
-        <h2>Welcome to Kandy</h2>
-        <p>A beautiful city surrounded by mountains and history.</p>
+
+    <div class="info">
+
+        <h2 class="section-title">
+            Welcome to Kandy
+        </h2>
+
+        <p>
+            Located in the central highlands of Sri Lanka,
+            Kandy is one of the country's most beautiful
+            and culturally important cities.
+        </p>
+
+        <p>
+            Known for its historic temples, peaceful lake,
+            traditional architecture and rich heritage,
+            Kandy offers visitors a unique experience
+            of Sri Lankan culture.
+        </p>
+
+        <p>
+            The city is home to the sacred Temple of the Tooth Relic,
+            a UNESCO World Heritage Site and an important
+            place of worship.
+        </p>
+
     </div>
 
-    <div class="intro">
-        <p>
-        Located in the central highlands of Sri Lanka, Kandy is one of
-        the country's most beautiful and culturally important cities.
-        Known for its historic temples, peaceful lake, traditional
-        architecture and rich heritage, Kandy offers visitors a unique
-        experience of Sri Lankan culture.
-        </p>
-        <br>
-        <p>
-        The city is home to the sacred Temple of the Tooth Relic,
-        a UNESCO World Heritage Site and an important place of worship.
-        </p>
-    </div>
 </section>
 
-<section id="explore">
-    <div class="section-title">
-        <h2>Top Attractions in Kandy</h2>
-        <p>Explore the beauty and heritage of the hill capital.</p>
+
+<!-- ATTRACTIONS -->
+
+<section class="attractions" id="attractions">
+
+    <h2 class="section-title">
+        Top Attractions in Kandy
+    </h2>
+
+    <p class="section-intro">
+        Explore the beauty, history and cultural heritage
+        of Sri Lanka's beautiful hill capital.
+    </p>
+
+    <div class="attraction-grid">
+
+        <div class="attraction-card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Sri_Dalada_Maligawa_Kandy.jpg"
+                alt="Sri Dalada Maligawa in Kandy">
+
+            <div class="card-content">
+
+                <h3>Temple of the Tooth</h3>
+
+                <p>
+                    Sri Dalada Maligawa is one of the most
+                    sacred Buddhist temples in the world.
+                    It is famous for housing the Sacred
+                    Tooth Relic of Lord Buddha.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="attraction-card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kandy_lake.jpg"
+                alt="Kandy Lake">
+
+            <div class="card-content">
+
+                <h3>Kandy Lake</h3>
+
+                <p>
+                    Enjoy a relaxing walk around this
+                    beautiful lake located in the heart
+                    of Kandy, beside the Temple of the Tooth.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="attraction-card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Peradeniya_Botanical_garden.jpg"
+                alt="Peradeniya Botanical Garden">
+
+            <div class="card-content">
+
+                <h3>Peradeniya Botanical Garden</h3>
+
+                <p>
+                    Explore beautiful gardens, tropical plants,
+                    colourful flowers and impressive avenues
+                    in one of Sri Lanka's famous botanical gardens.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="attraction-card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Bahirawakanda.jpg"
+                alt="Bahirawakanda Buddha Statue">
+
+            <div class="card-content">
+
+                <h3>Bahirawakanda Buddha Statue</h3>
+
+                <p>
+                    Visit the impressive Buddha statue
+                    overlooking Kandy and enjoy beautiful
+                    views of the surrounding city.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="attraction-card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Giant_lianas_Udawattakele_Forest_Reserve_Kandy.jpg"
+                alt="Udawattakele Forest Reserve">
+
+            <div class="card-content">
+
+                <h3>Udawattakele Forest Reserve</h3>
+
+                <p>
+                    Discover a peaceful forest reserve
+                    with walking trails, natural beauty
+                    and wildlife close to the city centre.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="attraction-card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Sri_Dalada_Maligawa_01.jpg"
+                alt="Traditional Buddhist heritage in Kandy">
+
+            <div class="card-content">
+
+                <h3>Kandy Cultural Heritage</h3>
+
+                <p>
+                    Discover traditional arts, crafts,
+                    music and cultural performances
+                    that celebrate the island's heritage.
+                </p>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="cards">
-
-        <div class="card">
-            <h3>Temple of the Tooth</h3>
-            <p>
-            Sri Dalada Maligawa is one of the most sacred Buddhist
-            temples in the world. It is famous for housing the
-            Sacred Tooth Relic of Lord Buddha.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Kandy Lake</h3>
-            <p>
-            Enjoy a relaxing walk around this beautiful lake
-            located in the heart of the city, beside the
-            Temple of the Tooth.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Peradeniya Botanical Garden</h3>
-            <p>
-            Explore beautiful gardens, tropical plants,
-            colourful flowers and impressive avenues
-            in one of Sri Lanka's famous botanical gardens.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Bahirawakanda Buddha Statue</h3>
-            <p>
-            Visit the impressive Buddha statue overlooking
-            Kandy and enjoy beautiful views of the surrounding city.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Kandy Cultural Dance</h3>
-            <p>
-            Experience traditional Sri Lankan dance,
-            music and cultural performances that
-            celebrate the island's heritage.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Udawattakele Forest Reserve</h3>
-            <p>
-            Discover a peaceful forest reserve with
-            walking trails, natural beauty and wildlife
-            close to the city centre.
-            </p>
-        </div>
-
-    </div>
 </section>
+
+
+<!-- WHY VISIT -->
 
 <section class="highlight">
-    <div class="section-title">
-        <h2>Why Visit Kandy?</h2>
-        <p>Experience the heart of Sri Lankan culture.</p>
+
+    <h2 class="section-title">
+        Why Visit Kandy?
+    </h2>
+
+    <div class="content-box">
+
+        <h3>Rich Cultural Heritage</h3>
+
+        <p>
+            Discover centuries of Sri Lankan history,
+            religious traditions and beautiful architecture.
+        </p>
+
+        <h3>Beautiful Nature</h3>
+
+        <p>
+            Enjoy mountains, botanical gardens, forests
+            and peaceful lakeside surroundings.
+        </p>
+
+        <h3>Local Experiences</h3>
+
+        <p>
+            Discover traditional food, local markets,
+            arts, crafts and cultural events.
+        </p>
+
     </div>
 
-    <div class="cards">
-
-        <div class="card">
-            <h3>Rich Heritage</h3>
-            <p>Discover centuries of Sri Lankan history and traditions.</p>
-        </div>
-
-        <div class="card">
-            <h3>Beautiful Nature</h3>
-            <p>Enjoy mountains, gardens, forests and peaceful surroundings.</p>
-        </div>
-
-        <div class="card">
-            <h3>Local Experiences</h3>
-            <p>Discover traditional food, arts, crafts and cultural events.</p>
-        </div>
-
-    </div>
 </section>
 
+
+<!-- THINGS TO DO -->
+
 <section>
-    <div class="section-title">
-        <h2>Suggested 2-Day Kandy Tour</h2>
-        <p>A wonderful way to explore the city.</p>
+
+    <h2 class="section-title">
+        Things to Do in Kandy
+    </h2>
+
+    <div class="content-box">
+
+        <ul>
+
+            <li>Visit the Temple of the Tooth Relic.</li>
+
+            <li>Enjoy a peaceful walk around Kandy Lake.</li>
+
+            <li>Explore Peradeniya Botanical Garden.</li>
+
+            <li>Visit Bahirawakanda Buddha Statue.</li>
+
+            <li>Discover the natural beauty of Udawattakele.</li>
+
+            <li>Explore traditional arts and cultural performances.</li>
+
+            <li>Enjoy local food and explore Kandy city.</li>
+
+        </ul>
+
     </div>
+
+</section>
+
+
+<!-- BEST TIME -->
+
+<section>
+
+    <h2 class="section-title">
+        Best Time to Visit Kandy
+    </h2>
+
+    <div class="content-box">
+
+        <p>
+            Kandy has a tropical highland climate.
+            The weather is generally warm, but rain
+            can occur during different times of the year.
+        </p>
+
+        <p>
+            February to April is often a pleasant period
+            to explore the city. July and August are also
+            popular because of the annual Esala Perahera.
+        </p>
+
+        <p>
+            Visitors should check the local weather forecast
+            before travelling and plan outdoor activities
+            accordingly.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- HOW TO REACH -->
+
+<section>
+
+    <h2 class="section-title">
+        How to Reach Kandy
+    </h2>
+
+    <div class="content-box">
+
+        <p>
+            Kandy is well connected to several major
+            destinations in Sri Lanka by road and rail.
+        </p>
+
+        <ul>
+
+            <li>
+                <strong>From Colombo:</strong>
+                Travel by road or train through the
+                central region towards Kandy.
+            </li>
+
+            <li>
+                <strong>From Nuwara Eliya:</strong>
+                Enjoy a scenic journey through the
+                beautiful hill-country roads.
+            </li>
+
+            <li>
+                <strong>From Ella:</strong>
+                Travel through the central highlands
+                and enjoy the surrounding landscapes.
+            </li>
+
+            <li>
+                <strong>By Train:</strong>
+                Kandy Railway Station connects the city
+                with several major destinations.
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- ACCOMMODATION -->
+
+<section>
+
+    <h2 class="section-title">
+        Accommodation in Kandy
+    </h2>
+
+    <p class="section-intro">
+        Find a comfortable place to stay while
+        exploring the cultural capital of Sri Lanka.
+    </p>
+
+    <div class="stay-grid">
+
+        <div class="stay-card">
+
+            <h3>Hotels & Resorts</h3>
+
+            <p>
+                Comfortable accommodation with facilities
+                for families and holiday visitors.
+            </p>
+
+        </div>
+
+
+        <div class="stay-card">
+
+            <h3>Boutique Hotels</h3>
+
+            <p>
+                Enjoy a relaxing stay with unique designs
+                and beautiful surroundings.
+            </p>
+
+        </div>
+
+
+        <div class="stay-card">
+
+            <h3>Guest Houses</h3>
+
+            <p>
+                Budget-friendly accommodation options
+                for travellers exploring Kandy.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ITINERARY -->
+
+<section>
+
+    <h2 class="section-title">
+        Suggested 2-Day Kandy Tour
+    </h2>
+
+    <p class="section-intro">
+        A simple itinerary to experience the culture,
+        nature and beauty of Kandy.
+    </p>
 
     <div class="itinerary">
 
-        <div class="day">
+        <div class="day-box">
+
             <h3>Day 01 – Culture & Heritage</h3>
-            <p>
-            • Visit the Temple of the Tooth.<br>
-            • Enjoy a walk around Kandy Lake.<br>
-            • Explore the city and local markets.<br>
-            • Experience a traditional cultural dance performance.
-            </p>
+
+            <ul>
+
+                <li>Visit the Temple of the Tooth.</li>
+
+                <li>Enjoy a walk around Kandy Lake.</li>
+
+                <li>Explore the city and local markets.</li>
+
+                <li>Experience a traditional cultural performance.</li>
+
+            </ul>
+
         </div>
 
-        <div class="day">
+
+        <div class="day-box">
+
             <h3>Day 02 – Nature & Scenic Views</h3>
-            <p>
-            • Visit Peradeniya Botanical Garden.<br>
-            • Explore Udawattakele Forest Reserve.<br>
-            • Visit Bahirawakanda Buddha Statue.<br>
-            • Enjoy the beautiful scenery of Kandy.
-            </p>
+
+            <ul>
+
+                <li>Visit Peradeniya Botanical Garden.</li>
+
+                <li>Explore Udawattakele Forest Reserve.</li>
+
+                <li>Visit Bahirawakanda Buddha Statue.</li>
+
+                <li>Enjoy the beautiful scenery of Kandy.</li>
+
+            </ul>
+
         </div>
 
     </div>
+
 </section>
+
+
+<!-- PHOTO CREDITS -->
+
+<section class="photo-credits">
+
+    <h2 class="section-title">
+        Photo Credits
+    </h2>
+
+    <div class="content-box">
+
+        <p>
+            We gratefully acknowledge the photographers
+            who shared these images through Wikimedia Commons.
+        </p>
+
+        <ul>
+
+            <li>
+                Sri Dalada Maligawa –
+                Nalin.Adikaram |
+                <a href="https://commons.wikimedia.org/wiki/File:Sri_Dalada_Maligawa_Kandy.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Kandy Lake –
+                Bernard Gagnon |
+                <a href="https://commons.wikimedia.org/wiki/File:Kandy_lake.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Peradeniya Botanical Garden –
+                Uregha |
+                <a href="https://commons.wikimedia.org/wiki/File:Peradeniya_Botanical_garden.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Bahirawakanda Buddha Statue –
+                Eswar1996 |
+                <a href="https://commons.wikimedia.org/wiki/File:Bahirawakanda.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Udawattakele Forest Reserve –
+                Buddhika Tharanga |
+                <a href="https://commons.wikimedia.org/wiki/File:Giant_lianas_Udawattakele_Forest_Reserve_Kandy.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Temple of the Tooth Buddha Statue –
+                Bernard Gagnon |
+                <a href="https://commons.wikimedia.org/wiki/File:Sri_Dalada_Maligawa_01.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+        </ul>
+
+        <p style="margin-top:20px;">
+            Images are used under their respective licenses.
+            Please check individual image license and
+            attribution requirements.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
 
 <section class="cta">
-    <h2>Ready to Discover Kandy?</h2>
-    <p>Let us help you plan a memorable journey through Sri Lanka.</p>
-    <a href="index.html#contact" class="btn">Plan Your Journey</a>
+
+    <h2>
+        Ready to Discover Kandy?
+    </h2>
+
+    <p>
+        Let us help you plan a memorable journey
+        through the cultural heart of Sri Lanka.
+    </p>
+
+    <a href="index.html#contact" class="btn">
+        Plan Your Journey
+    </a>
+
 </section>
 
+
+<!-- FOOTER -->
+
 <footer>
-    <p>© 2026 Explore Sri Lanka | Discover Paradise</p>
-    <p>Discover the beauty of Sri Lanka with us.</p>
-    <p class="photo-credit">
-    Main image: Wikimedia Commons |
-    <a href="https://commons.wikimedia.org/wiki/File:Kandy_Lake_and_the_Temple_of_the_Sacred_Tooth_Relic,_Kandy.jpg" target="_blank">View image source</a>
+
+    <p>
+        © 2026 <span>Explore Sri Lanka</span> |
+        Discover Paradise
     </p>
+
+    <p>
+        Discover the beauty of Sri Lanka with us.
+    </p>
+
 </footer>
 
 </body>
