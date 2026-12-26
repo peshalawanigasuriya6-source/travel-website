@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Nuwara Eliya | Explore Sri Lanka</title>
+<title>Nuwara Eliya Travel Guide | Explore Sri Lanka</title>
 
 <meta name="description" content="Discover Nuwara Eliya, Sri Lanka's Little England. Explore Gregory Lake, Hakgala Gardens, Horton Plains, tea estates and beautiful hill-country attractions.">
 
@@ -28,7 +27,7 @@ body {
     font-family: 'Poppins', sans-serif;
     background: #f5f8f4;
     color: #333;
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
 /* HEADER */
@@ -64,30 +63,33 @@ nav a:hover {
 /* HERO */
 
 .hero {
-    min-height: 520px;
+    min-height: 570px;
     background:
-    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)),
-    url("https://images.unsplash.com/photo-1585171353887-4a6caf1e852e?auto=format&fit=crop&w=1800&q=85");
-
+        linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)),
+        url("https://images.unsplash.com/photo-1585171353887-4a6caf1e852e?auto=format&fit=crop&w=1800&q=85");
     background-size: cover;
     background-position: center;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     text-align: center;
     color: white;
-    padding: 30px;
+    padding: 40px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
 }
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: 58px;
+    font-size: 60px;
     color: #e9bd68;
     margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 20px;
+    font-size: 21px;
 }
 
 /* COMMON SECTIONS */
@@ -114,6 +116,12 @@ section {
     border-radius: 5px;
 }
 
+.section-intro {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
 /* INTRO */
 
 .info {
@@ -134,12 +142,6 @@ section {
 
 .attractions {
     background: #f3f5ef;
-}
-
-.section-intro {
-    max-width: 800px;
-    margin: 0 auto 35px;
-    text-align: center;
 }
 
 .attraction-grid {
@@ -174,11 +176,11 @@ section {
 .card-content h3 {
     font-family: 'Playfair Display', serif;
     color: #123b32;
-    font-size: 23px;
+    font-size: 22px;
     margin-bottom: 10px;
 }
 
-/* OTHER CONTENT */
+/* CONTENT BOX */
 
 .content-box {
     background: white;
@@ -201,6 +203,31 @@ section {
     margin-bottom: 10px;
 }
 
+/* ACCOMMODATION */
+
+.stay-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.stay-card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,.06);
+}
+
+.stay-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #123b32;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
 /* ITINERARY */
 
 .itinerary {
@@ -211,7 +238,7 @@ section {
 
 .day-box {
     background: white;
-    padding: 25px;
+    padding: 28px;
     border-radius: 14px;
     box-shadow: 0 5px 18px rgba(0,0,0,.05);
 }
@@ -223,6 +250,29 @@ section {
     font-size: 23px;
 }
 
+.day-box ul {
+    padding-left: 22px;
+}
+
+/* PHOTO CREDITS */
+
+.photo-credits {
+    background: #eef3ed;
+}
+
+.photo-credits .content-box {
+    padding: 30px;
+}
+
+.photo-credits a {
+    color: #17634e;
+    text-decoration: none;
+}
+
+.photo-credits a:hover {
+    text-decoration: underline;
+}
+
 /* FOOTER */
 
 footer {
@@ -230,7 +280,6 @@ footer {
     color: white;
     text-align: center;
     padding: 28px;
-    margin-top: 40px;
 }
 
 footer span {
@@ -241,7 +290,8 @@ footer span {
 
 @media(max-width: 900px) {
 
-    .attraction-grid {
+    .attraction-grid,
+    .stay-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
@@ -289,6 +339,7 @@ footer span {
     }
 
     .attraction-grid,
+    .stay-grid,
     .itinerary {
         grid-template-columns: 1fr;
     }
@@ -310,6 +361,7 @@ footer span {
         <a href="/travel-website/">Home</a>
         <a href="/travel-website/sigiriya.html">Sigiriya</a>
         <a href="/travel-website/ella.html">Ella</a>
+        <a href="/travel-website/nuwara-eliya.html">Nuwara Eliya</a>
         <a href="#attractions">Attractions</a>
     </nav>
 
@@ -320,7 +372,7 @@ footer span {
 
 <section class="hero">
 
-    <div>
+    <div class="hero-content">
         <h1>Nuwara Eliya</h1>
         <p>Discover the Little England of Sri Lanka</p>
     </div>
@@ -330,24 +382,28 @@ footer span {
 
 <!-- INTRODUCTION -->
 
-<section class="info">
+<section>
 
-    <h2 class="section-title">Welcome to Nuwara Eliya</h2>
+    <div class="info">
 
-    <p>
-        Nuwara Eliya is one of Sri Lanka's most charming
-        hill-country destinations. Often known as "Little England",
-        this beautiful town is famous for its cool climate,
-        lush green tea plantations, misty mountains and
-        breathtaking scenery.
-    </p>
+        <h2 class="section-title">Welcome to Nuwara Eliya</h2>
 
-    <p>
-        From peaceful lakes and colourful gardens to historic
-        colonial buildings and spectacular mountain views,
-        Nuwara Eliya offers unforgettable experiences for
-        every traveller.
-    </p>
+        <p>
+            Nuwara Eliya is one of Sri Lanka's most charming
+            hill-country destinations. Often known as
+            "Little England", this beautiful town is famous
+            for its cool climate, lush green tea plantations,
+            misty mountains and breathtaking scenery.
+        </p>
+
+        <p>
+            From peaceful lakes and colourful gardens to
+            historic buildings and spectacular mountain views,
+            Nuwara Eliya offers memorable experiences for
+            every traveller.
+        </p>
+
+    </div>
 
 </section>
 
@@ -359,149 +415,121 @@ footer span {
     <h2 class="section-title">Top Attractions in Nuwara Eliya</h2>
 
     <p class="section-intro">
-        Discover the beautiful attractions of Nuwara Eliya,
-        from peaceful lakes and colourful gardens to misty
-        mountain landscapes and historic landmarks.
+        Discover beautiful lakes, gardens, mountain landscapes
+        and historic landmarks in Sri Lanka's hill country.
     </p>
 
     <div class="attraction-grid">
 
-        <!-- GREGORY LAKE -->
-
         <div class="attraction-card">
 
-           <img
-    src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Gregory_lake_-_Nuwara_Eliya.jpg"
-    alt="Gregory Lake in Nuwara Eliya"> 
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Gregory_lake_-_Nuwara_Eliya.jpg"
+                alt="Gregory Lake in Nuwara Eliya">
 
             <div class="card-content">
-
                 <h3>Gregory Lake</h3>
-
                 <p>
                     Gregory Lake is one of the most popular
                     attractions in Nuwara Eliya. Surrounded by
-                    beautiful green hills, it is a wonderful
-                    place to enjoy peaceful scenery and relaxing
-                    lakeside views.
+                    green hills, it is a wonderful place to
+                    enjoy peaceful lakeside views.
                 </p>
-
             </div>
 
         </div>
 
 
-        <!-- HAKGALA GARDENS -->
-
         <div class="attraction-card">
 
-          <img
-    src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Hakgala_botanical_gardens.jpg"
-    alt="Hakgala Botanical Garden in Nuwara Eliya">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Hakgala_botanical_gardens.jpg"
+                alt="Hakgala Botanical Garden">
 
             <div class="card-content">
-
                 <h3>Hakgala Botanical Garden</h3>
-
                 <p>
                     Hakgala Botanical Garden is famous for
                     its beautiful flowers, roses, orchids
                     and diverse plant collections. It is
                     a peaceful place surrounded by nature.
                 </p>
-
             </div>
 
         </div>
 
 
-        <!-- HORTON PLAINS -->
-
         <div class="attraction-card">
 
             <img
-    src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Horton_plains_-_Sri_Lanka.jpg"
-    alt="Horton Plains National Park in Sri Lanka">
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Horton_plains_-_Sri_Lanka.jpg"
+                alt="Horton Plains National Park">
+
             <div class="card-content">
-
                 <h3>Horton Plains National Park</h3>
-
                 <p>
                     Horton Plains is a beautiful highland
                     national park known for its cloud forests,
                     grasslands, World's End viewpoint and
                     scenic walking trails.
                 </p>
-
             </div>
 
         </div>
 
 
-        <!-- VICTORIA PARK -->
-
         <div class="attraction-card">
 
-              <img
-    src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Vicpark.jpg"
-    alt="Victoria Park in Nuwara Eliya">   
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Vicpark.jpg"
+                alt="Victoria Park in Nuwara Eliya">
+
             <div class="card-content">
-
                 <h3>Victoria Park</h3>
-
                 <p>
                     Victoria Park is a peaceful green space
                     in the heart of Nuwara Eliya. Visitors
                     can enjoy colourful flowers, beautiful
                     gardens and relaxing walks.
                 </p>
-
             </div>
 
         </div>
 
-
-        <!-- PEDRO TEA ESTATE -->
-
-        <div class="attraction-card">
-
-          <img
-    src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Tea_Estate_Nuwara_Eliya.jpg"
-    alt="Tea plantations near Nuwara Eliya">
-
-            <div class="card-content">
-
-              <h3>Tea Plantations near Nuwara Eliya</h3>
-
-                <p>
-                    The tea plantations around Nuwara Eliya offer visitors
-an opportunity to discover Sri Lanka's famous Ceylon tea
-and enjoy beautiful estate scenery.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- SEETHA AMMAN TEMPLE -->
 
         <div class="attraction-card">
 
             <img
-            src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Seetha_amman_temple-3-seetha_eliya-nuwara_eliya-Sri_Lanka.jpg"
-alt="Seetha Amman Temple in Seetha Eliya, Nuwara Eliya">
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Tea_Estate_Nuwara_Eliya.jpg"
+                alt="Tea plantations near Nuwara Eliya">
+
             <div class="card-content">
+                <h3>Tea Plantations</h3>
+                <p>
+                    The tea plantations around Nuwara Eliya
+                    offer visitors an opportunity to discover
+                    Sri Lanka's famous Ceylon tea and enjoy
+                    beautiful estate scenery.
+                </p>
+            </div>
 
+        </div>
+
+
+        <div class="attraction-card">
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Seetha_amman_temple-3-seetha_eliya-nuwara_eliya-Sri_Lanka.jpg"
+                alt="Seetha Amman Temple">
+
+            <div class="card-content">
                 <h3>Seetha Amman Temple</h3>
-
                 <p>
                     Seetha Amman Temple is a well-known Hindu
                     temple located in Seetha Eliya. It is
                     associated with the Ramayana tradition
                     and attracts many visitors.
                 </p>
-
             </div>
 
         </div>
@@ -525,7 +553,7 @@ alt="Seetha Amman Temple in Seetha Eliya, Nuwara Eliya">
             <li>Discover the scenic landscapes of Horton Plains.</li>
             <li>Visit a tea estate and learn about Ceylon tea.</li>
             <li>Explore the town's historic buildings.</li>
-            <li>Enjoy the cool climate and beautiful mountain views.</li>
+            <li>Enjoy the cool climate and mountain views.</li>
             <li>Discover local food and fresh highland produce.</li>
         </ul>
 
@@ -612,21 +640,36 @@ alt="Seetha Amman Temple in Seetha Eliya, Nuwara Eliya">
 
     <h2 class="section-title">Accommodation in Nuwara Eliya</h2>
 
-    <div class="content-box">
+    <p class="section-intro">
+        Find a comfortable place to stay and enjoy the
+        peaceful atmosphere of the hill country.
+    </p>
 
-        <p>
-            Nuwara Eliya offers a variety of accommodation
-            options for visitors, including hotels, guesthouses,
-            holiday cottages and comfortable stays surrounded
-            by tea plantations and mountain scenery.
-        </p>
+    <div class="stay-grid">
 
-        <p>
-            Visitors can choose accommodation according to
-            their budget, travel plans and preferred location.
-            It is advisable to check recent reviews and confirm
-            availability before making a reservation.
-        </p>
+        <div class="stay-card">
+            <h3>Hotels & Resorts</h3>
+            <p>
+                Comfortable accommodation with facilities
+                for families, couples and holiday visitors.
+            </p>
+        </div>
+
+        <div class="stay-card">
+            <h3>Holiday Cottages</h3>
+            <p>
+                Enjoy a relaxing stay in cosy cottages
+                surrounded by beautiful mountain scenery.
+            </p>
+        </div>
+
+        <div class="stay-card">
+            <h3>Guest Houses</h3>
+            <p>
+                Budget-friendly accommodation options
+                for travellers exploring Nuwara Eliya.
+            </p>
+        </div>
 
     </div>
 
@@ -649,7 +692,7 @@ alt="Seetha Amman Temple in Seetha Eliya, Nuwara Eliya">
                 <li>Visit Gregory Lake.</li>
                 <li>Explore Victoria Park.</li>
                 <li>Discover the historic town centre.</li>
-                <li>Visit a tea plantation near Nuwara Eliya.
+                <li>Visit a tea plantation near Nuwara Eliya.</li>
                 <li>Enjoy the beautiful evening scenery.</li>
             </ul>
 
@@ -674,6 +717,75 @@ alt="Seetha Amman Temple in Seetha Eliya, Nuwara Eliya">
 </section>
 
 
+<!-- PHOTO CREDITS -->
+
+<section class="photo-credits">
+
+    <h2 class="section-title">Photo Credits</h2>
+
+    <div class="content-box">
+
+        <p>
+            We gratefully acknowledge the photographers
+            who shared these images through Wikimedia Commons.
+        </p>
+
+        <ul>
+
+            <li>
+                Gregory Lake – NIRMAL99430 |
+                <a href="https://commons.wikimedia.org/wiki/File:Gregory_lake_-_Nuwara_Eliya.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Hakgala Botanical Garden – Prabothd |
+                <a href="https://commons.wikimedia.org/wiki/File:Hakgala_botanical_gardens.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Horton Plains – Waranga Dissanayake |
+                <a href="https://commons.wikimedia.org/wiki/File:Horton_plains_-_Sri_Lanka.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Victoria Park – Menaka1996 |
+                <a href="https://commons.wikimedia.org/wiki/File:Vicpark.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Tea Estate – Keshani Kaveesha |
+                <a href="https://commons.wikimedia.org/wiki/File:Tea_Estate_Nuwara_Eliya.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+            <li>
+                Seetha Amman Temple – Yercaud-elango |
+                <a href="https://commons.wikimedia.org/wiki/File:Seetha_amman_temple-3-seetha_eliya-nuwara_eliya-Sri_Lanka.jpg" target="_blank" rel="noopener">
+                    Wikimedia Commons
+                </a>
+            </li>
+
+        </ul>
+
+        <p style="margin-top:20px;">
+            Images are used under their respective licenses.
+            Please check the individual image license and attribution requirements.
+        </p>
+
+    </div>
+
+</section>
+
+
 <!-- FOOTER -->
 
 <footer>
@@ -683,45 +795,6 @@ alt="Seetha Amman Temple in Seetha Eliya, Nuwara Eliya">
         Discover Paradise
     </p>
 
- <section class="photo-credits" style="padding: 35px 8%; background: #f5f8f4;">
-    <h2>Photo Credits</h2>
-    <p>We gratefully acknowledge the photographers who shared these images through Wikimedia Commons.</p>
-<ul style="list-style-type: disc; padding-left: 25px; color: #26352f; display: block;">
-    <li>Gregory Lake – NIRMAL99430 |
-        <a href="https://commons.wikimedia.org/wiki/File:Gregory_lake_-_Nuwara_Eliya.jpg" target="_blank">Wikimedia Commons</a>
-    </li>
-   
-        <li>Hakgala Botanical Garden – Prabothd |
-            <a href="https://commons.wikimedia.org/wiki/File:Hakgala_botanical_gardens.jpg" target="_blank">Wikimedia Commons</a>
-        </li>
-
-        <li>Horton Plains – Waranga Dissanayake |
-            <a href="https://commons.wikimedia.org/wiki/File:Horton_plains_-_Sri_Lanka.jpg" target="_blank">Wikimedia Commons</a>
-        </li>
-
-        <li>Victoria Park – Menaka1996 |
-            <a href="https://commons.wikimedia.org/wiki/File:Vicpark.jpg" target="_blank">Wikimedia Commons</a>
-        </li>
-
-        <li>Tea Estate – Keshani Kaveesha |
-            <a href="https://commons.wikimedia.org/wiki/File:Tea_Estate_Nuwara_Eliya.jpg" target="_blank">Wikimedia Commons</a>
-        </li>
-
-        <li>Seetha Amman Temple – Yercaud-elango |
-            <a href="https://commons.wikimedia.org/wiki/File:Seetha_amman_temple-3-seetha_eliya-nuwara_eliya-Sri_Lanka.jpg" target="_blank">Wikimedia Commons</a>
-        </li>
-    </ul>
-
-    <p>
-        Images are used under their respective Creative Commons licenses.
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">
-            CC BY-SA 4.0
-        </a>
-    </p>
-</section>
-
-<footer>
-   <p>© 2026 <span>Explore Sri Lanka</span> | Discover Paradise</p>
 </footer>
 
 </body>
