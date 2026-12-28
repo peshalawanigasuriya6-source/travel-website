@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peshalawanigasuriya6-source.github.io/travel-website/sitemap.xml
