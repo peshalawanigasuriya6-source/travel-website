@@ -107,27 +107,61 @@ header {
     color: #e9bd68;
 }
 
-/* HERO */
+/* HERO VIDEO */
 
 .hero {
     min-height: 650px;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
     color: white;
-
-    background:
-    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)),
-   url('hero-sri-lanka.webp');
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
     padding: 100px 20px;
+    overflow: hidden;
+    isolation: isolate;
 }
 
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0,0,0,.40),
+        rgba(0,0,0,.60)
+    );
+    z-index: -1;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 62px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    color: #e9bd68;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
 .hero-content {
     max-width: 850px;
 }
@@ -482,6 +516,17 @@ footer p {
 <!-- HERO -->
 
 <section class="hero" id="home">
+
+<video class="hero-video"
+       autoplay
+       muted
+       loop
+       playsinline
+       poster="hero-sri-lanka.webp">
+
+    <source src="sri-lanka-hero.mp4" type="video/mp4">
+
+</video>
 
 <div class="hero-content">
 
